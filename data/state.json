@@ -1,10 +1,10 @@
 {
- "updated": 1795873291874,
+ "updated": 1795901085586,
  "riskPct": 0.5,
  "blackout": null,
  "minPaper": 10,
  "scannedAt": "2026-11-28T11:27:02.895Z",
- "briefing": "Sentiment delle ultime 6 ore (modello FinBERT) – BTC: neutro (-0.17).",
+ "briefing": "Sentiment delle ultime 6 ore (modello FinBERT) – BTC: neutro (+0.13).",
  "signals": [
   {
    "sym": "BNBUSDT",
@@ -13,7 +13,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1795795199999,
-   "price": 549.51,
+   "price": 550.97,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -42,7 +42,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1794700799999,
-   "price": 6.453,
+   "price": 6.438,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -71,7 +71,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 0.05638,
+   "price": 0.05645,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -100,7 +100,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 70.42,
+   "price": 70.32,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -129,15 +129,15 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793318399999,
-   "price": 59109.36,
+   "price": 59308.48,
    "entry": null,
    "sl": null,
    "tp": null,
    "size": null,
    "news": {
-    "score": 0,
+    "score": -1,
     "heads": [
-     "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value"
+     "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization"
     ]
    },
    "bt": {
@@ -153,23 +153,23 @@
    },
    "key": "BTCUSDT-4h-sma-20-80-2-3",
    "llm": {
-    "score": -0.17,
+    "score": 0.13,
     "risk": "low",
-    "note": "sentiment -0.17 su 1 titoli"
+    "note": "sentiment +0.13 su 1 titoli"
    }
   },
   {
    "sym": "LTCUSDT",
    "tf": "1h",
    "strat": "Incrocio SMA 20/50 SL2/TP4 ATR",
-   "dir": "FLAT",
-   "action": "FLAT (SL/TP colpito)",
-   "since": 1795759199999,
-   "price": 43.71,
-   "entry": null,
-   "sl": null,
-   "tp": null,
-   "size": null,
+   "dir": "SHORT",
+   "action": "ATTIVO",
+   "since": 1795895999999,
+   "price": 43.68,
+   "entry": 43.8,
+   "sl": 44.49018539222511,
+   "tp": 42.419629215549776,
+   "size": 31.7,
    "news": {
     "score": 0,
     "heads": []
@@ -195,6 +195,21 @@
   "sumPct": 12.41
  },
  "recent": [
+  {
+   "id": "LTCUSDT-1h-1795895999999",
+   "key": "LTCUSDT-1h-sma-20-50-2-4",
+   "sym": "LTCUSDT",
+   "tf": "1h",
+   "dir": "SHORT",
+   "entry": 43.8,
+   "sl": 44.49018539222511,
+   "tp": 42.419629215549776,
+   "slPct": 1.576,
+   "t0": 1795895999999,
+   "status": "open",
+   "news": 0,
+   "blackout": false
+  },
   {
    "id": "TRXUSDT-4h-1795060799999",
    "key": "TRXUSDT-4h-brk-20-0-1-2",
@@ -459,25 +474,6 @@
    "exit": 11.496291070609583,
    "t1": 1793113200000,
    "pct": -1.164,
-   "r": -1.16
-  },
-  {
-   "id": "LINKUSDT-1h-1793026799999",
-   "key": "LINKUSDT-1h-sma-5-50-1-2",
-   "sym": "LINKUSDT",
-   "tf": "1h",
-   "dir": "LONG",
-   "entry": 11.569,
-   "sl": 11.456068122050432,
-   "tp": 11.794863755899136,
-   "slPct": 0.976,
-   "t0": 1793026799999,
-   "status": "sl",
-   "news": 0,
-   "blackout": false,
-   "exit": 11.456068122050432,
-   "t1": 1793030400000,
-   "pct": -1.136,
    "r": -1.16
   }
  ]
