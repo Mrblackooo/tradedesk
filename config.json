@@ -26,6 +26,25 @@
  },
  "watch": [
   {
+   "sym": "LTCUSDT",
+   "tf": "1h",
+   "st": "sma",
+   "a": 20,
+   "b": 50,
+   "ks": 2,
+   "kt": 4,
+   "lo": false,
+   "active": true,
+   "adopted": "2026-11-18T11:16:36.291Z",
+   "bt": {
+    "wrTest": 0.639,
+    "t": 2.66,
+    "n": 36,
+    "sharpeTest": 5.78
+   },
+   "tested": "2026-11-29T11:38:02.492Z"
+  },
+  {
    "sym": "BNBUSDT",
    "tf": "1h",
    "st": "rsi",
@@ -42,7 +61,7 @@
     "n": 20,
     "sharpeTest": 3.48
    },
-   "tested": "2026-11-28T11:27:02.893Z"
+   "tested": "2026-11-29T11:38:02.494Z"
   },
   {
    "sym": "AVAXUSDT",
@@ -59,9 +78,9 @@
     "wrTest": 0.48,
     "t": 2.08,
     "n": 25,
-    "sharpeTest": 1.62
+    "sharpeTest": 1.63
    },
-   "tested": "2026-11-28T11:27:02.895Z"
+   "tested": "2026-11-29T11:38:02.494Z"
   },
   {
    "sym": "DOGEUSDT",
@@ -80,7 +99,7 @@
     "n": 20,
     "sharpeTest": 1.85
    },
-   "tested": "2026-11-28T11:27:02.895Z"
+   "tested": "2026-11-29T11:38:02.494Z"
   },
   {
    "sym": "SOLUSDT",
@@ -99,7 +118,7 @@
     "n": 22,
     "sharpeTest": 1.56
    },
-   "tested": "2026-11-28T11:27:02.895Z"
+   "tested": "2026-11-29T11:38:02.494Z"
   },
   {
    "sym": "BTCUSDT",
@@ -118,27 +137,8 @@
     "n": 26,
     "sharpeTest": 1.69
    },
-   "tested": "2026-11-28T11:27:02.895Z"
-  },
-  {
-   "sym": "LTCUSDT",
-   "tf": "1h",
-   "st": "sma",
-   "a": 20,
-   "b": 50,
-   "ks": 2,
-   "kt": 4,
-   "lo": false,
-   "active": true,
-   "adopted": "2026-11-18T11:16:36.291Z",
-   "bt": {
-    "wrTest": 0.639,
-    "t": 2.73,
-    "n": 36,
-    "sharpeTest": 5.96
-   },
-   "tested": "2026-11-28T11:27:02.895Z"
+   "tested": "2026-11-29T11:38:02.494Z"
   }
  ],
- "scannedAt": "2026-11-28T11:27:02.895Z"
+ "scannedAt": "2026-11-29T11:38:02.494Z"
 }
