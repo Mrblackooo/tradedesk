@@ -1,11 +1,40 @@
 {
- "updated": 1795949700555,
+ "updated": 1795979256393,
  "riskPct": 0.5,
  "blackout": null,
  "minPaper": 10,
- "scannedAt": "2026-11-28T11:27:02.895Z",
- "briefing": "Sentiment delle ultime 6 ore (modello FinBERT) – BNB: neutro (+0.13).",
+ "scannedAt": "2026-11-29T11:38:02.494Z",
+ "briefing": null,
  "signals": [
+  {
+   "sym": "LTCUSDT",
+   "tf": "1h",
+   "strat": "Incrocio SMA 20/50 SL2/TP4 ATR",
+   "dir": "FLAT",
+   "action": "FLAT (SL/TP colpito)",
+   "since": 1795978799999,
+   "price": 44.27,
+   "entry": null,
+   "sl": null,
+   "tp": null,
+   "size": null,
+   "news": {
+    "score": 0,
+    "heads": []
+   },
+   "bt": {
+    "wrTest": 0.639,
+    "t": 2.66,
+    "n": 36,
+    "sharpeTest": 5.78
+   },
+   "stage": "osservazione",
+   "proof": {
+    "n": 1,
+    "avgR": -1.1
+   },
+   "key": "LTCUSDT-1h-sma-20-50-2-4"
+  },
   {
    "sym": "BNBUSDT",
    "tf": "1h",
@@ -13,16 +42,14 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1795795199999,
-   "price": 541.34,
+   "price": 559.56,
    "entry": null,
    "sl": null,
    "tp": null,
    "size": null,
    "news": {
-    "score": -1,
-    "heads": [
-     "Pots Money IBS exploit drains $5.71M in USDT on BNB Chain"
-    ]
+    "score": 0,
+    "heads": []
    },
    "bt": {
     "wrTest": 0.65,
@@ -35,12 +62,7 @@
     "n": 0,
     "avgR": null
    },
-   "key": "BNBUSDT-1h-rsi-35-70-1.5-2",
-   "llm": {
-    "score": 0.13,
-    "risk": "low",
-    "note": "sentiment +0.13 su 1 titoli"
-   }
+   "key": "BNBUSDT-1h-rsi-35-70-1.5-2"
   },
   {
    "sym": "AVAXUSDT",
@@ -49,7 +71,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1794700799999,
-   "price": 6.272,
+   "price": 6.512,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -62,7 +84,7 @@
     "wrTest": 0.48,
     "t": 2.08,
     "n": 25,
-    "sharpeTest": 1.62
+    "sharpeTest": 1.63
    },
    "stage": "osservazione",
    "proof": {
@@ -78,7 +100,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 0.05554,
+   "price": 0.05823,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -107,7 +129,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 69.33,
+   "price": 72.57,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -136,7 +158,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793318399999,
-   "price": 58427.31,
+   "price": 60629.94,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -157,42 +179,13 @@
     "avgR": 0.17
    },
    "key": "BTCUSDT-4h-sma-20-80-2-3"
-  },
-  {
-   "sym": "LTCUSDT",
-   "tf": "1h",
-   "strat": "Incrocio SMA 20/50 SL2/TP4 ATR",
-   "dir": "SHORT",
-   "action": "ATTIVO",
-   "since": 1795895999999,
-   "price": 42.88,
-   "entry": 43.8,
-   "sl": 44.49018539222511,
-   "tp": 42.419629215549776,
-   "size": 31.7,
-   "news": {
-    "score": 0,
-    "heads": []
-   },
-   "bt": {
-    "wrTest": 0.639,
-    "t": 2.73,
-    "n": 36,
-    "sharpeTest": 5.96
-   },
-   "stage": "osservazione",
-   "proof": {
-    "n": 0,
-    "avgR": null
-   },
-   "key": "LTCUSDT-1h-sma-20-50-2-4"
   }
  ],
  "paper": {
-  "n": 27,
-  "wr": 0.333,
-  "avgR": -0.26,
-  "sumPct": 12.41
+  "n": 28,
+  "wr": 0.321,
+  "avgR": -0.29,
+  "sumPct": 10.68
  },
  "recent": [
   {
@@ -206,9 +199,13 @@
    "tp": 42.419629215549776,
    "slPct": 1.576,
    "t0": 1795895999999,
-   "status": "open",
+   "status": "sl",
    "news": 0,
-   "blackout": false
+   "blackout": false,
+   "exit": 44.49018539222511,
+   "t1": 1795975200000,
+   "pct": -1.736,
+   "r": -1.1
   },
   {
    "id": "TRXUSDT-4h-1795060799999",
