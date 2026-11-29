@@ -1,10 +1,10 @@
 {
- "updated": 1795919625212,
+ "updated": 1795949700555,
  "riskPct": 0.5,
  "blackout": null,
  "minPaper": 10,
  "scannedAt": "2026-11-28T11:27:02.895Z",
- "briefing": null,
+ "briefing": "Sentiment delle ultime 6 ore (modello FinBERT) – BNB: neutro (+0.13).",
  "signals": [
   {
    "sym": "BNBUSDT",
@@ -13,14 +13,16 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1795795199999,
-   "price": 550.09,
+   "price": 541.34,
    "entry": null,
    "sl": null,
    "tp": null,
    "size": null,
    "news": {
-    "score": 0,
-    "heads": []
+    "score": -1,
+    "heads": [
+     "Pots Money IBS exploit drains $5.71M in USDT on BNB Chain"
+    ]
    },
    "bt": {
     "wrTest": 0.65,
@@ -33,7 +35,12 @@
     "n": 0,
     "avgR": null
    },
-   "key": "BNBUSDT-1h-rsi-35-70-1.5-2"
+   "key": "BNBUSDT-1h-rsi-35-70-1.5-2",
+   "llm": {
+    "score": 0.13,
+    "risk": "low",
+    "note": "sentiment +0.13 su 1 titoli"
+   }
   },
   {
    "sym": "AVAXUSDT",
@@ -42,7 +49,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1794700799999,
-   "price": 6.434,
+   "price": 6.272,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -71,7 +78,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 0.05643,
+   "price": 0.05554,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -100,7 +107,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 70.39,
+   "price": 69.33,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -129,7 +136,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793318399999,
-   "price": 59289.78,
+   "price": 58427.31,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -158,7 +165,7 @@
    "dir": "SHORT",
    "action": "ATTIVO",
    "since": 1795895999999,
-   "price": 43.77,
+   "price": 42.88,
    "entry": 43.8,
    "sl": 44.49018539222511,
    "tp": 42.419629215549776,
