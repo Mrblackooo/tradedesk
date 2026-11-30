@@ -1,37 +1,37 @@
 {
- "updated": 1796032532809,
+ "updated": 1796080650324,
  "riskPct": 0.5,
  "blackout": null,
  "minPaper": 10,
- "scannedAt": "2026-11-29T11:38:02.494Z",
- "briefing": "Sentiment delle ultime 6 ore (modello FinBERT) – BTC: neutro (+0.26).",
+ "scannedAt": "2026-11-30T13:04:11.925Z",
+ "briefing": "Sentiment delle ultime 6 ore (modello FinBERT) – BTC: positivo (+0.79).",
  "signals": [
   {
    "sym": "LTCUSDT",
    "tf": "1h",
    "strat": "Incrocio SMA 20/50 SL2/TP4 ATR",
-   "dir": "LONG",
+   "dir": "SHORT",
    "action": "ATTIVO",
-   "since": 1796025599999,
-   "price": 43.29,
-   "entry": 43.61,
-   "sl": 42.77952456879529,
-   "tp": 45.270950862409414,
-   "size": 26.3,
+   "since": 1796036399999,
+   "price": 44.13,
+   "entry": 43.63,
+   "sl": 44.44616418453234,
+   "tp": 41.99767163093532,
+   "size": 26.7,
    "news": {
     "score": 0,
     "heads": []
    },
    "bt": {
-    "wrTest": 0.639,
-    "t": 2.66,
-    "n": 36,
-    "sharpeTest": 5.78
+    "wrTest": 0.605,
+    "t": 2.47,
+    "n": 38,
+    "sharpeTest": 5.4
    },
    "stage": "osservazione",
    "proof": {
-    "n": 1,
-    "avgR": -1.1
+    "n": 2,
+    "avgR": -1.09
    },
    "key": "LTCUSDT-1h-sma-20-50-2-4"
   },
@@ -42,7 +42,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1795795199999,
-   "price": 551.29,
+   "price": 555.77,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -71,7 +71,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1794700799999,
-   "price": 6.38,
+   "price": 6.617,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -100,7 +100,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 0.05769,
+   "price": 0.0597,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -129,7 +129,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 71.32,
+   "price": 72.6,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -158,7 +158,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793318399999,
-   "price": 59267.08,
+   "price": 59798.01,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -166,8 +166,8 @@
    "news": {
     "score": -1,
     "heads": [
-     "Bitcoin drops to $59,000 as AI rebound lifts Asian stocks",
-     "Bitcoin ETFs near $6B in outflows before November’s final session"
+     "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
+     "Mercado Bitcoin restores more trading services after $49M hack"
     ]
    },
    "bt": {
@@ -183,17 +183,17 @@
    },
    "key": "BTCUSDT-4h-sma-20-80-2-3",
    "llm": {
-    "score": 0.26,
+    "score": 0.79,
     "risk": "low",
-    "note": "sentiment +0.26 su 2 titoli"
+    "note": "sentiment +0.79 su 2 titoli"
    }
   }
  ],
  "paper": {
-  "n": 28,
-  "wr": 0.321,
-  "avgR": -0.29,
-  "sumPct": 10.68
+  "n": 29,
+  "wr": 0.31,
+  "avgR": -0.31,
+  "sumPct": 8.61
  },
  "recent": [
   {
@@ -207,9 +207,13 @@
    "tp": 45.270950862409414,
    "slPct": 1.904,
    "t0": 1796025599999,
-   "status": "open",
+   "status": "sl",
    "news": 0,
-   "blackout": false
+   "blackout": false,
+   "exit": 42.77952456879529,
+   "t1": 1796047200000,
+   "pct": -2.064,
+   "r": -1.08
   },
   {
    "id": "LTCUSDT-1h-1795895999999",
