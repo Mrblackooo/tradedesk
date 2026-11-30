@@ -1,23 +1,23 @@
 {
- "updated": 1796001384458,
+ "updated": 1796032532809,
  "riskPct": 0.5,
  "blackout": null,
  "minPaper": 10,
  "scannedAt": "2026-11-29T11:38:02.494Z",
- "briefing": null,
+ "briefing": "Sentiment delle ultime 6 ore (modello FinBERT) – BTC: neutro (+0.26).",
  "signals": [
   {
    "sym": "LTCUSDT",
    "tf": "1h",
    "strat": "Incrocio SMA 20/50 SL2/TP4 ATR",
-   "dir": "FLAT",
-   "action": "FLAT (SL/TP colpito)",
-   "since": 1795978799999,
-   "price": 43.81,
-   "entry": null,
-   "sl": null,
-   "tp": null,
-   "size": null,
+   "dir": "LONG",
+   "action": "ATTIVO",
+   "since": 1796025599999,
+   "price": 43.29,
+   "entry": 43.61,
+   "sl": 42.77952456879529,
+   "tp": 45.270950862409414,
+   "size": 26.3,
    "news": {
     "score": 0,
     "heads": []
@@ -42,7 +42,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1795795199999,
-   "price": 558.19,
+   "price": 551.29,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -71,7 +71,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1794700799999,
-   "price": 6.434,
+   "price": 6.38,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -100,7 +100,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 0.05777,
+   "price": 0.05769,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -129,7 +129,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 71.93,
+   "price": 71.32,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -158,14 +158,17 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793318399999,
-   "price": 60409.68,
+   "price": 59267.08,
    "entry": null,
    "sl": null,
    "tp": null,
    "size": null,
    "news": {
-    "score": 0,
-    "heads": []
+    "score": -1,
+    "heads": [
+     "Bitcoin drops to $59,000 as AI rebound lifts Asian stocks",
+     "Bitcoin ETFs near $6B in outflows before November’s final session"
+    ]
    },
    "bt": {
     "wrTest": 0.538,
@@ -178,7 +181,12 @@
     "n": 2,
     "avgR": 0.17
    },
-   "key": "BTCUSDT-4h-sma-20-80-2-3"
+   "key": "BTCUSDT-4h-sma-20-80-2-3",
+   "llm": {
+    "score": 0.26,
+    "risk": "low",
+    "note": "sentiment +0.26 su 2 titoli"
+   }
   }
  ],
  "paper": {
@@ -188,6 +196,21 @@
   "sumPct": 10.68
  },
  "recent": [
+  {
+   "id": "LTCUSDT-1h-1796025599999",
+   "key": "LTCUSDT-1h-sma-20-50-2-4",
+   "sym": "LTCUSDT",
+   "tf": "1h",
+   "dir": "LONG",
+   "entry": 43.61,
+   "sl": 42.77952456879529,
+   "tp": 45.270950862409414,
+   "slPct": 1.904,
+   "t0": 1796025599999,
+   "status": "open",
+   "news": 0,
+   "blackout": false
+  },
   {
    "id": "LTCUSDT-1h-1795895999999",
    "key": "LTCUSDT-1h-sma-20-50-2-4",
@@ -453,25 +476,6 @@
    "t1": 1793203200000,
    "pct": 3.385,
    "r": 1.43
-  },
-  {
-   "id": "LINKUSDT-1h-1793044799999",
-   "key": "LINKUSDT-1h-sma-5-50-1-2",
-   "sym": "LINKUSDT",
-   "tf": "1h",
-   "dir": "SHORT",
-   "entry": 11.382,
-   "sl": 11.496291070609583,
-   "tp": 11.15341785878083,
-   "slPct": 1.004,
-   "t0": 1793044799999,
-   "status": "sl",
-   "news": 0,
-   "blackout": false,
-   "exit": 11.496291070609583,
-   "t1": 1793113200000,
-   "pct": -1.164,
-   "r": -1.16
   }
  ]
 }
