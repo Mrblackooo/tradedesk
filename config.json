@@ -26,25 +26,6 @@
  },
  "watch": [
   {
-   "sym": "LTCUSDT",
-   "tf": "1h",
-   "st": "sma",
-   "a": 20,
-   "b": 50,
-   "ks": 2,
-   "kt": 4,
-   "lo": false,
-   "active": true,
-   "adopted": "2026-11-18T11:16:36.291Z",
-   "bt": {
-    "wrTest": 0.605,
-    "t": 2.47,
-    "n": 38,
-    "sharpeTest": 5.4
-   },
-   "tested": "2026-11-30T13:04:11.924Z"
-  },
-  {
    "sym": "BNBUSDT",
    "tf": "1h",
    "st": "rsi",
@@ -61,7 +42,7 @@
     "n": 20,
     "sharpeTest": 3.48
    },
-   "tested": "2026-11-30T13:04:11.925Z"
+   "tested": "2026-12-01T20:34:49.506Z"
   },
   {
    "sym": "AVAXUSDT",
@@ -76,11 +57,11 @@
    "adopted": "2026-11-20T10:59:59.235Z",
    "bt": {
     "wrTest": 0.48,
-    "t": 2.08,
+    "t": 2.07,
     "n": 25,
-    "sharpeTest": 1.63
+    "sharpeTest": 1.66
    },
-   "tested": "2026-11-30T13:04:11.925Z"
+   "tested": "2026-12-01T20:34:49.507Z"
   },
   {
    "sym": "DOGEUSDT",
@@ -99,7 +80,7 @@
     "n": 20,
     "sharpeTest": 1.85
    },
-   "tested": "2026-11-30T13:04:11.925Z"
+   "tested": "2026-12-01T20:34:49.507Z"
   },
   {
    "sym": "SOLUSDT",
@@ -118,27 +99,46 @@
     "n": 22,
     "sharpeTest": 1.56
    },
-   "tested": "2026-11-30T13:04:11.925Z"
+   "tested": "2026-12-01T20:34:49.507Z"
+  },
+  {
+   "sym": "LTCUSDT",
+   "tf": "1h",
+   "st": "sma",
+   "a": 20,
+   "b": 50,
+   "ks": 2,
+   "kt": 4,
+   "lo": false,
+   "active": true,
+   "adopted": "2026-11-18T11:16:36.291Z",
+   "bt": {
+    "wrTest": 0.59,
+    "t": 2.16,
+    "n": 39,
+    "sharpeTest": 4.73
+   },
+   "tested": "2026-12-01T20:34:49.507Z"
   },
   {
    "sym": "BTCUSDT",
    "tf": "4h",
-   "st": "sma",
-   "a": 20,
-   "b": 80,
-   "ks": 2,
-   "kt": 3,
+   "st": "bb",
+   "a": 30,
+   "b": 25,
+   "ks": 3,
+   "kt": 4.5,
    "lo": false,
    "active": true,
-   "adopted": "2026-10-12T10:24:01.305Z",
+   "adopted": "2026-12-01T20:34:49.507Z",
    "bt": {
-    "wrTest": 0.538,
-    "t": 1.49,
-    "n": 26,
-    "sharpeTest": 1.69
+    "wrTest": 0.786,
+    "t": 2.56,
+    "n": 28,
+    "sharpeTest": 2.24
    },
-   "tested": "2026-11-30T13:04:11.925Z"
+   "tested": "2026-12-01T20:34:49.507Z"
   }
  ],
- "scannedAt": "2026-11-30T13:04:11.925Z"
+ "scannedAt": "2026-12-01T20:34:49.508Z"
 }
