@@ -1,10 +1,10 @@
 {
- "updated": 1796080650324,
+ "updated": 1796126050102,
  "riskPct": 0.5,
  "blackout": null,
  "minPaper": 10,
  "scannedAt": "2026-11-30T13:04:11.925Z",
- "briefing": "Sentiment delle ultime 6 ore (modello FinBERT) – BTC: positivo (+0.79).",
+ "briefing": "Sentiment delle ultime 6 ore (modello FinBERT) – BTC: neutro (+0.12).",
  "signals": [
   {
    "sym": "LTCUSDT",
@@ -13,7 +13,7 @@
    "dir": "SHORT",
    "action": "ATTIVO",
    "since": 1796036399999,
-   "price": 44.13,
+   "price": 43.71,
    "entry": 43.63,
    "sl": 44.44616418453234,
    "tp": 41.99767163093532,
@@ -42,7 +42,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1795795199999,
-   "price": 555.77,
+   "price": 564.58,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -71,7 +71,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1794700799999,
-   "price": 6.617,
+   "price": 6.648,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -100,7 +100,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 0.0597,
+   "price": 0.05937,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -129,7 +129,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 72.6,
+   "price": 73.64,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -158,16 +158,19 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793318399999,
-   "price": 59798.01,
+   "price": 61201.41,
    "entry": null,
    "sl": null,
    "tp": null,
    "size": null,
    "news": {
-    "score": -1,
+    "score": 0,
     "heads": [
-     "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
-     "Mercado Bitcoin restores more trading services after $49M hack"
+     "Bitcoin bounces above $61,000 after worst month since 2022 as ETF outflows hit ninth day",
+     "Bitcoin reclaims $61,000, Zcash jumps 10% as Anthropic's encryption scare proves theoretical",
+     "Bitcoin price rebounds to $61K after worst monthly loss since June 2022",
+     "Bitcoin ETFs post worst month on record with $6.2B in outflows",
+     "Trump Media borrows $450M against Bitcoin to repay convertible debt"
     ]
    },
    "bt": {
@@ -183,9 +186,9 @@
    },
    "key": "BTCUSDT-4h-sma-20-80-2-3",
    "llm": {
-    "score": 0.79,
+    "score": 0.12,
     "risk": "low",
-    "note": "sentiment +0.79 su 2 titoli"
+    "note": "sentiment +0.12 su 5 titoli"
    }
   }
  ],
