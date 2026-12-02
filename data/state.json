@@ -1,40 +1,11 @@
 {
- "updated": 1796126050102,
+ "updated": 1796208064315,
  "riskPct": 0.5,
  "blackout": null,
  "minPaper": 10,
- "scannedAt": "2026-11-30T13:04:11.925Z",
- "briefing": "Sentiment delle ultime 6 ore (modello FinBERT) – BTC: neutro (+0.12).",
+ "scannedAt": "2026-12-01T20:34:49.508Z",
+ "briefing": "Sentiment delle ultime 6 ore (modello FinBERT) – BTC: positivo (+0.51).",
  "signals": [
-  {
-   "sym": "LTCUSDT",
-   "tf": "1h",
-   "strat": "Incrocio SMA 20/50 SL2/TP4 ATR",
-   "dir": "SHORT",
-   "action": "ATTIVO",
-   "since": 1796036399999,
-   "price": 43.71,
-   "entry": 43.63,
-   "sl": 44.44616418453234,
-   "tp": 41.99767163093532,
-   "size": 26.7,
-   "news": {
-    "score": 0,
-    "heads": []
-   },
-   "bt": {
-    "wrTest": 0.605,
-    "t": 2.47,
-    "n": 38,
-    "sharpeTest": 5.4
-   },
-   "stage": "osservazione",
-   "proof": {
-    "n": 2,
-    "avgR": -1.09
-   },
-   "key": "LTCUSDT-1h-sma-20-50-2-4"
-  },
   {
    "sym": "BNBUSDT",
    "tf": "1h",
@@ -42,7 +13,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1795795199999,
-   "price": 564.58,
+   "price": 563.8,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -71,7 +42,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1794700799999,
-   "price": 6.648,
+   "price": 6.472,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -82,9 +53,9 @@
    },
    "bt": {
     "wrTest": 0.48,
-    "t": 2.08,
+    "t": 2.07,
     "n": 25,
-    "sharpeTest": 1.63
+    "sharpeTest": 1.66
    },
    "stage": "osservazione",
    "proof": {
@@ -100,7 +71,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 0.05937,
+   "price": 0.05889,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -129,7 +100,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 73.64,
+   "price": 72.31,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -152,43 +123,72 @@
    "key": "SOLUSDT-1d-sma-20-30-2-3"
   },
   {
+   "sym": "LTCUSDT",
+   "tf": "1h",
+   "strat": "Incrocio SMA 20/50 SL2/TP4 ATR",
+   "dir": "SHORT",
+   "action": "ATTIVO",
+   "since": 1796169599999,
+   "price": 42.38,
+   "entry": 42.85,
+   "sl": 43.689587592139986,
+   "tp": 41.17082481572003,
+   "size": 25.5,
+   "news": {
+    "score": 0,
+    "heads": []
+   },
+   "bt": {
+    "wrTest": 0.59,
+    "t": 2.16,
+    "n": 39,
+    "sharpeTest": 4.73
+   },
+   "stage": "osservazione",
+   "proof": {
+    "n": 2,
+    "avgR": -1.09
+   },
+   "key": "LTCUSDT-1h-sma-20-50-2-4"
+  },
+  {
    "sym": "BTCUSDT",
    "tf": "4h",
-   "strat": "Incrocio SMA 20/80 SL2/TP3 ATR",
+   "strat": "Bollinger 30/25 SL3/TP4.5 ATR",
    "dir": "FLAT",
-   "action": "FLAT (SL/TP colpito)",
-   "since": 1793318399999,
-   "price": 61201.41,
+   "action": "FLAT",
+   "since": 1794542399999,
+   "price": 59634.11,
    "entry": null,
    "sl": null,
    "tp": null,
    "size": null,
    "news": {
-    "score": 0,
+    "score": -1,
     "heads": [
-     "Bitcoin bounces above $61,000 after worst month since 2022 as ETF outflows hit ninth day",
-     "Bitcoin reclaims $61,000, Zcash jumps 10% as Anthropic's encryption scare proves theoretical",
-     "Bitcoin price rebounds to $61K after worst monthly loss since June 2022",
-     "Bitcoin ETFs post worst month on record with $6.2B in outflows",
-     "Trump Media borrows $450M against Bitcoin to repay convertible debt"
+     "Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments",
+     "Hedge funds have dumped their bitcoin shorts and its not necessarily bullish",
+     "Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound",
+     "Fireblocks claims 95% cut in quantum-safe Bitcoin computing costs",
+     "Bitcoin ETF outflow streak nears record as holders face 25% losses"
     ]
    },
    "bt": {
-    "wrTest": 0.538,
-    "t": 1.49,
-    "n": 26,
-    "sharpeTest": 1.69
+    "wrTest": 0.786,
+    "t": 2.56,
+    "n": 28,
+    "sharpeTest": 2.24
    },
    "stage": "osservazione",
    "proof": {
-    "n": 2,
-    "avgR": 0.17
+    "n": 0,
+    "avgR": null
    },
-   "key": "BTCUSDT-4h-sma-20-80-2-3",
+   "key": "BTCUSDT-4h-bb-30-25-3-4.5",
    "llm": {
-    "score": 0.12,
+    "score": 0.51,
     "risk": "low",
-    "note": "sentiment +0.12 su 5 titoli"
+    "note": "sentiment +0.51 su 5 titoli"
    }
   }
  ],
