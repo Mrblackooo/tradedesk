@@ -1,10 +1,10 @@
 {
- "updated": 1796208064315,
+ "updated": 1796302589742,
  "riskPct": 0.5,
  "blackout": null,
  "minPaper": 10,
- "scannedAt": "2026-12-01T20:34:49.508Z",
- "briefing": "Sentiment delle ultime 6 ore (modello FinBERT) – BTC: positivo (+0.51).",
+ "scannedAt": "2026-12-03T01:45:19.630Z",
+ "briefing": "Sentiment delle ultime 6 ore (modello FinBERT) – BTC: negativo (-0.6).",
  "signals": [
   {
    "sym": "BNBUSDT",
@@ -13,7 +13,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1795795199999,
-   "price": 563.8,
+   "price": 502.29,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -23,10 +23,10 @@
     "heads": []
    },
    "bt": {
-    "wrTest": 0.65,
-    "t": 1.69,
-    "n": 20,
-    "sharpeTest": 3.48
+    "wrTest": 0.684,
+    "t": 1.94,
+    "n": 19,
+    "sharpeTest": 3.9
    },
    "stage": "osservazione",
    "proof": {
@@ -36,13 +36,42 @@
    "key": "BNBUSDT-1h-rsi-35-70-1.5-2"
   },
   {
+   "sym": "LTCUSDT",
+   "tf": "1h",
+   "strat": "Incrocio SMA 20/50 SL2/TP4 ATR",
+   "dir": "FLAT",
+   "action": "FLAT (SL/TP colpito)",
+   "since": 1796277599999,
+   "price": 38.98,
+   "entry": null,
+   "sl": null,
+   "tp": null,
+   "size": null,
+   "news": {
+    "score": 0,
+    "heads": []
+   },
+   "bt": {
+    "wrTest": 0.59,
+    "t": 2.22,
+    "n": 39,
+    "sharpeTest": 4.84
+   },
+   "stage": "osservazione",
+   "proof": {
+    "n": 2,
+    "avgR": -1.09
+   },
+   "key": "LTCUSDT-1h-sma-20-50-2-4"
+  },
+  {
    "sym": "AVAXUSDT",
    "tf": "1d",
    "strat": "Incrocio SMA 5/50 SL2/TP3 ATR",
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1794700799999,
-   "price": 6.472,
+   "price": 5.916,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -55,7 +84,7 @@
     "wrTest": 0.48,
     "t": 2.07,
     "n": 25,
-    "sharpeTest": 1.66
+    "sharpeTest": 1.65
    },
    "stage": "osservazione",
    "proof": {
@@ -71,7 +100,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 0.05889,
+   "price": 0.0534,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -100,7 +129,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 72.31,
+   "price": 63.22,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -123,54 +152,25 @@
    "key": "SOLUSDT-1d-sma-20-30-2-3"
   },
   {
-   "sym": "LTCUSDT",
-   "tf": "1h",
-   "strat": "Incrocio SMA 20/50 SL2/TP4 ATR",
-   "dir": "SHORT",
-   "action": "ATTIVO",
-   "since": 1796169599999,
-   "price": 42.38,
-   "entry": 42.85,
-   "sl": 43.689587592139986,
-   "tp": 41.17082481572003,
-   "size": 25.5,
-   "news": {
-    "score": 0,
-    "heads": []
-   },
-   "bt": {
-    "wrTest": 0.59,
-    "t": 2.16,
-    "n": 39,
-    "sharpeTest": 4.73
-   },
-   "stage": "osservazione",
-   "proof": {
-    "n": 2,
-    "avgR": -1.09
-   },
-   "key": "LTCUSDT-1h-sma-20-50-2-4"
-  },
-  {
    "sym": "BTCUSDT",
    "tf": "4h",
    "strat": "Bollinger 30/25 SL3/TP4.5 ATR",
    "dir": "FLAT",
-   "action": "FLAT",
-   "since": 1794542399999,
-   "price": 59634.11,
+   "action": "FLAT (SL/TP colpito)",
+   "since": 1796299199999,
+   "price": 51291.97,
    "entry": null,
    "sl": null,
    "tp": null,
    "size": null,
    "news": {
-    "score": -1,
+    "score": 0,
     "heads": [
-     "Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments",
-     "Hedge funds have dumped their bitcoin shorts and its not necessarily bullish",
-     "Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound",
-     "Fireblocks claims 95% cut in quantum-safe Bitcoin computing costs",
-     "Bitcoin ETF outflow streak nears record as holders face 25% losses"
+     "As bitcoin wilts, there’s one crypto-market sector that’s forging ahead",
+     "Bitcoin sinks to lowest since 2024 as NSA and Cloudflare warnings stoke cryptography fears",
+     "U.S. government urges faster move to quantum-resistant encryption, bitcoin crashes to $52,000",
+     "Live updates: Bitcoin nosedives below $53,000 as U.S. issues quantum warning",
+     "Four wallets dormant for 17 years move 50 BTC each after NSA quantum alert"
     ]
    },
    "bt": {
@@ -186,9 +186,9 @@
    },
    "key": "BTCUSDT-4h-bb-30-25-3-4.5",
    "llm": {
-    "score": 0.51,
+    "score": -0.6,
     "risk": "low",
-    "note": "sentiment +0.51 su 5 titoli"
+    "note": "sentiment -0.6 su 5 titoli"
    }
   }
  ],
