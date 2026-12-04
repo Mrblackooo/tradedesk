@@ -1,10 +1,10 @@
 {
- "updated": 1796403853973,
+ "updated": 1796428121318,
  "riskPct": 0.5,
  "blackout": null,
  "minPaper": 10,
  "scannedAt": "2026-12-04T03:58:25.957Z",
- "briefing": "Sentiment delle ultime 6 ore (modello FinBERT) – BTC: positivo (+0.57).",
+ "briefing": "Sentiment delle ultime 6 ore (modello FinBERT) – SOL: neutro (+0.09); BTC: positivo (+1.02).",
  "signals": [
   {
    "sym": "BNBUSDT",
@@ -13,7 +13,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1795795199999,
-   "price": 495.19,
+   "price": 430.73,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -42,7 +42,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1796277599999,
-   "price": 38.71,
+   "price": 33.66,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -71,7 +71,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1794700799999,
-   "price": 5.996,
+   "price": 5.431,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -100,7 +100,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 0.05498,
+   "price": 0.04683,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -129,14 +129,16 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 64.31,
+   "price": 57.81,
    "entry": null,
    "sl": null,
    "tp": null,
    "size": null,
    "news": {
     "score": 0,
-    "heads": []
+    "heads": [
+     "‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec"
+    ]
    },
    "bt": {
     "wrTest": 0.545,
@@ -149,7 +151,12 @@
     "n": 0,
     "avgR": null
    },
-   "key": "SOLUSDT-1d-sma-20-30-2-3"
+   "key": "SOLUSDT-1d-sma-20-30-2-3",
+   "llm": {
+    "score": 0.09,
+    "risk": "low",
+    "note": "sentiment +0.09 su 1 titoli"
+   }
   },
   {
    "sym": "BTCUSDT",
@@ -158,7 +165,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1796299199999,
-   "price": 50607.05,
+   "price": 45464.5,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -166,9 +173,9 @@
    "news": {
     "score": 0,
     "heads": [
-     "Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally",
-     "Early bitcoin miners move $183 million in BTC to new addresses in apparent defensive shift",
-     "Espresso clocks 17-second average in quantum-resistant Bitcoin test"
+     "Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan",
+     "Why Metaplanet might sell Bitcoin to buy back its stock",
+     "Bitcoin exchange inflows reach highest level since FTX collapse"
     ]
    },
    "bt": {
@@ -184,9 +191,9 @@
    },
    "key": "BTCUSDT-4h-bb-30-25-3-4.5",
    "llm": {
-    "score": 0.57,
+    "score": 1.02,
     "risk": "low",
-    "note": "sentiment +0.57 su 3 titoli"
+    "note": "sentiment +1.02 su 3 titoli"
    }
   }
  ],
