@@ -1,10 +1,10 @@
 {
- "updated": 1796302589742,
+ "updated": 1796372166692,
  "riskPct": 0.5,
  "blackout": null,
  "minPaper": 10,
- "scannedAt": "2026-12-03T01:45:19.630Z",
- "briefing": "Sentiment delle ultime 6 ore (modello FinBERT) – BTC: negativo (-0.6).",
+ "scannedAt": "2026-12-04T03:58:25.957Z",
+ "briefing": "Sentiment delle ultime 6 ore (modello FinBERT) – BTC: positivo (+0.79).",
  "signals": [
   {
    "sym": "BNBUSDT",
@@ -24,9 +24,9 @@
    },
    "bt": {
     "wrTest": 0.684,
-    "t": 1.94,
+    "t": 1.9,
     "n": 19,
-    "sharpeTest": 3.9
+    "sharpeTest": 3.8
    },
    "stage": "osservazione",
    "proof": {
@@ -42,7 +42,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1796277599999,
-   "price": 38.98,
+   "price": 39.05,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -53,9 +53,9 @@
    },
    "bt": {
     "wrTest": 0.59,
-    "t": 2.22,
+    "t": 2.29,
     "n": 39,
-    "sharpeTest": 4.84
+    "sharpeTest": 5.04
    },
    "stage": "osservazione",
    "proof": {
@@ -71,7 +71,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1794700799999,
-   "price": 5.916,
+   "price": 6.024,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -82,9 +82,9 @@
    },
    "bt": {
     "wrTest": 0.48,
-    "t": 2.07,
+    "t": 2.09,
     "n": 25,
-    "sharpeTest": 1.65
+    "sharpeTest": 1.62
    },
    "stage": "osservazione",
    "proof": {
@@ -100,7 +100,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 0.0534,
+   "price": 0.0552,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -129,7 +129,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 63.22,
+   "price": 66.66,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -158,26 +158,26 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1796299199999,
-   "price": 51291.97,
+   "price": 50535.53,
    "entry": null,
    "sl": null,
    "tp": null,
    "size": null,
    "news": {
-    "score": 0,
+    "score": -1,
     "heads": [
-     "As bitcoin wilts, there’s one crypto-market sector that’s forging ahead",
-     "Bitcoin sinks to lowest since 2024 as NSA and Cloudflare warnings stoke cryptography fears",
-     "U.S. government urges faster move to quantum-resistant encryption, bitcoin crashes to $52,000",
-     "Live updates: Bitcoin nosedives below $53,000 as U.S. issues quantum warning",
-     "Four wallets dormant for 17 years move 50 BTC each after NSA quantum alert"
+     "Quantum scare makes bitcoin nearly 3 times more risky than gold",
+     "Nearly 7 million bitcoin face a quantum threat. Here’s what a cryptography break could mean",
+     "Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target",
+     "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
+     "Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘cryptographic war mode’"
     ]
    },
    "bt": {
-    "wrTest": 0.786,
-    "t": 2.56,
-    "n": 28,
-    "sharpeTest": 2.24
+    "wrTest": 0.759,
+    "t": 1.81,
+    "n": 29,
+    "sharpeTest": 1.71
    },
    "stage": "osservazione",
    "proof": {
@@ -186,9 +186,9 @@
    },
    "key": "BTCUSDT-4h-bb-30-25-3-4.5",
    "llm": {
-    "score": -0.6,
+    "score": 0.79,
     "risk": "low",
-    "note": "sentiment -0.6 su 5 titoli"
+    "note": "sentiment +0.79 su 5 titoli"
    }
   }
  ],
