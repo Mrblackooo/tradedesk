@@ -1,10 +1,10 @@
 {
- "updated": 1796372166692,
+ "updated": 1796403853973,
  "riskPct": 0.5,
  "blackout": null,
  "minPaper": 10,
  "scannedAt": "2026-12-04T03:58:25.957Z",
- "briefing": "Sentiment delle ultime 6 ore (modello FinBERT) – BTC: positivo (+0.79).",
+ "briefing": "Sentiment delle ultime 6 ore (modello FinBERT) – BTC: positivo (+0.57).",
  "signals": [
   {
    "sym": "BNBUSDT",
@@ -13,7 +13,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1795795199999,
-   "price": 502.29,
+   "price": 495.19,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -42,7 +42,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1796277599999,
-   "price": 39.05,
+   "price": 38.71,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -71,7 +71,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1794700799999,
-   "price": 6.024,
+   "price": 5.996,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -100,7 +100,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 0.0552,
+   "price": 0.05498,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -129,7 +129,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 66.66,
+   "price": 64.31,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -158,19 +158,17 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1796299199999,
-   "price": 50535.53,
+   "price": 50607.05,
    "entry": null,
    "sl": null,
    "tp": null,
    "size": null,
    "news": {
-    "score": -1,
+    "score": 0,
     "heads": [
-     "Quantum scare makes bitcoin nearly 3 times more risky than gold",
-     "Nearly 7 million bitcoin face a quantum threat. Here’s what a cryptography break could mean",
-     "Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target",
-     "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
-     "Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘cryptographic war mode’"
+     "Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally",
+     "Early bitcoin miners move $183 million in BTC to new addresses in apparent defensive shift",
+     "Espresso clocks 17-second average in quantum-resistant Bitcoin test"
     ]
    },
    "bt": {
@@ -186,9 +184,9 @@
    },
    "key": "BTCUSDT-4h-bb-30-25-3-4.5",
    "llm": {
-    "score": 0.79,
+    "score": 0.57,
     "risk": "low",
-    "note": "sentiment +0.79 su 5 titoli"
+    "note": "sentiment +0.57 su 3 titoli"
    }
   }
  ],
