@@ -1,10 +1,10 @@
 {
- "updated": 1796445926009,
+ "updated": 1796478656580,
  "riskPct": 0.5,
  "blackout": null,
  "minPaper": 10,
- "scannedAt": "2026-12-04T03:58:25.957Z",
- "briefing": "Sentiment delle ultime 6 ore (modello FinBERT) – BTC: negativo (-1.98).",
+ "scannedAt": "2026-12-05T11:35:58.267Z",
+ "briefing": null,
  "signals": [
   {
    "sym": "BNBUSDT",
@@ -13,7 +13,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1795795199999,
-   "price": 433.73,
+   "price": 417.58,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -23,10 +23,10 @@
     "heads": []
    },
    "bt": {
-    "wrTest": 0.684,
-    "t": 1.9,
-    "n": 19,
-    "sharpeTest": 3.8
+    "wrTest": 0.647,
+    "t": 1.47,
+    "n": 17,
+    "sharpeTest": 3
    },
    "stage": "osservazione",
    "proof": {
@@ -42,7 +42,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1796277599999,
-   "price": 34.25,
+   "price": 32.17,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -52,10 +52,10 @@
     "heads": []
    },
    "bt": {
-    "wrTest": 0.59,
-    "t": 2.29,
-    "n": 39,
-    "sharpeTest": 5.04
+    "wrTest": 0.605,
+    "t": 2.4,
+    "n": 38,
+    "sharpeTest": 5.19
    },
    "stage": "osservazione",
    "proof": {
@@ -71,7 +71,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1794700799999,
-   "price": 5.444,
+   "price": 5.199,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -84,7 +84,7 @@
     "wrTest": 0.48,
     "t": 2.09,
     "n": 25,
-    "sharpeTest": 1.62
+    "sharpeTest": 1.61
    },
    "stage": "osservazione",
    "proof": {
@@ -100,7 +100,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 0.04604,
+   "price": 0.04336,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -129,7 +129,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 57.12,
+   "price": 54.74,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -158,20 +158,14 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1796299199999,
-   "price": 44598.28,
+   "price": 42075.46,
    "entry": null,
    "sl": null,
    "tp": null,
    "size": null,
    "news": {
     "score": 0,
-    "heads": [
-     "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
-     "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says",
-     "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
-     "Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan",
-     "Why Metaplanet might sell Bitcoin to buy back its stock"
-    ]
+    "heads": []
    },
    "bt": {
     "wrTest": 0.759,
@@ -184,12 +178,7 @@
     "n": 0,
     "avgR": null
    },
-   "key": "BTCUSDT-4h-bb-30-25-3-4.5",
-   "llm": {
-    "score": -1.98,
-    "risk": "low",
-    "note": "sentiment -1.98 su 5 titoli"
-   }
+   "key": "BTCUSDT-4h-bb-30-25-3-4.5"
   }
  ],
  "paper": {
