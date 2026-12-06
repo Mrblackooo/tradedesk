@@ -1,10 +1,10 @@
 {
- "updated": 1796554593886,
+ "updated": 1796584197192,
  "riskPct": 0.5,
  "blackout": null,
  "minPaper": 10,
- "scannedAt": "2026-12-05T11:35:58.267Z",
- "briefing": null,
+ "scannedAt": "2026-12-06T11:30:25.018Z",
+ "briefing": "Sentiment delle ultime 6 ore (modello FinBERT) – BTC: positivo (+0.79).",
  "signals": [
   {
    "sym": "BNBUSDT",
@@ -13,7 +13,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1795795199999,
-   "price": 444.74,
+   "price": 458.26,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -42,7 +42,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1796277599999,
-   "price": 33.22,
+   "price": 34.08,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -52,10 +52,10 @@
     "heads": []
    },
    "bt": {
-    "wrTest": 0.605,
-    "t": 2.4,
-    "n": 38,
-    "sharpeTest": 5.19
+    "wrTest": 0.595,
+    "t": 2.26,
+    "n": 37,
+    "sharpeTest": 4.91
    },
    "stage": "osservazione",
    "proof": {
@@ -71,7 +71,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1794700799999,
-   "price": 5.523,
+   "price": 5.685,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -100,7 +100,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 0.04682,
+   "price": 0.0492,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -129,7 +129,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 60.02,
+   "price": 61.65,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -158,14 +158,16 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1796299199999,
-   "price": 44957.84,
+   "price": 46081.04,
    "entry": null,
    "sl": null,
    "tp": null,
    "size": null,
    "news": {
-    "score": 0,
-    "heads": []
+    "score": 1,
+    "heads": [
+     "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse"
+    ]
    },
    "bt": {
     "wrTest": 0.759,
@@ -178,7 +180,12 @@
     "n": 0,
     "avgR": null
    },
-   "key": "BTCUSDT-4h-bb-30-25-3-4.5"
+   "key": "BTCUSDT-4h-bb-30-25-3-4.5",
+   "llm": {
+    "score": 0.79,
+    "risk": "low",
+    "note": "sentiment +0.79 su 1 titoli"
+   }
   }
  ],
  "paper": {
