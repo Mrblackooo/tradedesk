@@ -1,10 +1,10 @@
 {
- "updated": 1796637230345,
+ "updated": 1796687068199,
  "riskPct": 0.5,
  "blackout": null,
  "minPaper": 10,
- "scannedAt": "2026-12-06T11:30:25.018Z",
- "briefing": "Sentiment delle ultime 6 ore (modello FinBERT) – BTC: negativo (-0.53).",
+ "scannedAt": "2026-12-07T12:49:51.322Z",
+ "briefing": "Sentiment delle ultime 6 ore (modello FinBERT) – BTC: negativo (-0.52).",
  "signals": [
   {
    "sym": "BNBUSDT",
@@ -13,7 +13,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1795795199999,
-   "price": 464.52,
+   "price": 452.06,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -42,7 +42,7 @@
    "dir": "LONG",
    "action": "ATTIVO",
    "since": 1796594399999,
-   "price": 34.99,
+   "price": 35.18,
    "entry": 34.63,
    "sl": 33.37479559930501,
    "tp": 37.14040880138998,
@@ -52,10 +52,10 @@
     "heads": []
    },
    "bt": {
-    "wrTest": 0.595,
-    "t": 2.26,
-    "n": 37,
-    "sharpeTest": 4.91
+    "wrTest": 0.605,
+    "t": 2.28,
+    "n": 38,
+    "sharpeTest": 4.89
    },
    "stage": "osservazione",
    "proof": {
@@ -71,7 +71,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1794700799999,
-   "price": 5.799,
+   "price": 5.603,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -82,9 +82,9 @@
    },
    "bt": {
     "wrTest": 0.48,
-    "t": 2.09,
+    "t": 2.07,
     "n": 25,
-    "sharpeTest": 1.61
+    "sharpeTest": 1.65
    },
    "stage": "osservazione",
    "proof": {
@@ -100,7 +100,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 0.05047,
+   "price": 0.04882,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -129,7 +129,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 62.73,
+   "price": 59.4,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -158,17 +158,18 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1796299199999,
-   "price": 48167.73,
+   "price": 47695.9,
    "entry": null,
    "sl": null,
    "tp": null,
    "size": null,
    "news": {
-    "score": -1,
+    "score": 1,
     "heads": [
-     "Bitcoin jumps 2% after steepest weekly slide since Three Arrows' collapse",
-     "Binance moves 248,600 bitcoin, worth $11 billion, to new wallets after AI warnings",
-     "Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare"
+     "Quantum-safe bitcoin payments now cost about $1, down from as much as $200",
+     "Bitcoin treasury firms split on strategy amid market downturn",
+     "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
+     "BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks"
     ]
    },
    "bt": {
@@ -184,9 +185,9 @@
    },
    "key": "BTCUSDT-4h-bb-30-25-3-4.5",
    "llm": {
-    "score": -0.53,
+    "score": -0.52,
     "risk": "low",
-    "note": "sentiment -0.53 su 3 titoli"
+    "note": "sentiment -0.52 su 4 titoli"
    }
   }
  ],
