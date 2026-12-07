@@ -1,10 +1,10 @@
 {
- "updated": 1796606132892,
+ "updated": 1796637230345,
  "riskPct": 0.5,
  "blackout": null,
  "minPaper": 10,
  "scannedAt": "2026-12-06T11:30:25.018Z",
- "briefing": null,
+ "briefing": "Sentiment delle ultime 6 ore (modello FinBERT) – BTC: negativo (-0.53).",
  "signals": [
   {
    "sym": "BNBUSDT",
@@ -13,7 +13,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1795795199999,
-   "price": 457.88,
+   "price": 464.52,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -42,7 +42,7 @@
    "dir": "LONG",
    "action": "ATTIVO",
    "since": 1796594399999,
-   "price": 35.02,
+   "price": 34.99,
    "entry": 34.63,
    "sl": 33.37479559930501,
    "tp": 37.14040880138998,
@@ -71,7 +71,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1794700799999,
-   "price": 5.666,
+   "price": 5.799,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -100,7 +100,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 0.04896,
+   "price": 0.05047,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -129,7 +129,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 60.78,
+   "price": 62.73,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -158,14 +158,18 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1796299199999,
-   "price": 46223.16,
+   "price": 48167.73,
    "entry": null,
    "sl": null,
    "tp": null,
    "size": null,
    "news": {
-    "score": 0,
-    "heads": []
+    "score": -1,
+    "heads": [
+     "Bitcoin jumps 2% after steepest weekly slide since Three Arrows' collapse",
+     "Binance moves 248,600 bitcoin, worth $11 billion, to new wallets after AI warnings",
+     "Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare"
+    ]
    },
    "bt": {
     "wrTest": 0.759,
@@ -178,7 +182,12 @@
     "n": 0,
     "avgR": null
    },
-   "key": "BTCUSDT-4h-bb-30-25-3-4.5"
+   "key": "BTCUSDT-4h-bb-30-25-3-4.5",
+   "llm": {
+    "score": -0.53,
+    "risk": "low",
+    "note": "sentiment -0.53 su 3 titoli"
+   }
   }
  ],
  "paper": {
