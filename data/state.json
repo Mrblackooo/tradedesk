@@ -1,10 +1,10 @@
 {
- "updated": 1796719111104,
+ "updated": 1796763330749,
  "riskPct": 0.5,
  "blackout": null,
  "minPaper": 10,
- "scannedAt": "2026-12-07T12:49:51.322Z",
- "briefing": "Sentiment delle ultime 6 ore (modello FinBERT) – BTC: positivo (+0.66).",
+ "scannedAt": "2026-12-08T14:00:12.050Z",
+ "briefing": "Sentiment delle ultime 6 ore (modello FinBERT) – BTC: neutro (+0.33).",
  "signals": [
   {
    "sym": "BNBUSDT",
@@ -13,7 +13,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1795795199999,
-   "price": 449.51,
+   "price": 447.21,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -24,9 +24,9 @@
    },
    "bt": {
     "wrTest": 0.647,
-    "t": 1.47,
+    "t": 1.26,
     "n": 17,
-    "sharpeTest": 3
+    "sharpeTest": 2.67
    },
    "stage": "osservazione",
    "proof": {
@@ -42,9 +42,9 @@
    "dir": "LONG",
    "action": "ATTIVO",
    "since": 1796594399999,
-   "price": 35.48,
+   "price": 35.3,
    "entry": 34.63,
-   "sl": 33.37479559930501,
+   "sl": 33.37479559930502,
    "tp": 37.14040880138998,
    "size": 13.8,
    "news": {
@@ -52,10 +52,10 @@
     "heads": []
    },
    "bt": {
-    "wrTest": 0.605,
-    "t": 2.28,
-    "n": 38,
-    "sharpeTest": 4.89
+    "wrTest": 0.622,
+    "t": 2.34,
+    "n": 37,
+    "sharpeTest": 4.97
    },
    "stage": "osservazione",
    "proof": {
@@ -71,7 +71,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1794700799999,
-   "price": 5.692,
+   "price": 5.718,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -82,9 +82,9 @@
    },
    "bt": {
     "wrTest": 0.48,
-    "t": 2.07,
+    "t": 2.08,
     "n": 25,
-    "sharpeTest": 1.65
+    "sharpeTest": 1.63
    },
    "stage": "osservazione",
    "proof": {
@@ -100,7 +100,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 0.04878,
+   "price": 0.04904,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -129,7 +129,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 59.34,
+   "price": 60.02,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -158,7 +158,7 @@
    "dir": "FLAT",
    "action": "FLAT",
    "since": 1796299199999,
-   "price": 47483.53,
+   "price": 47554.79,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -166,10 +166,9 @@
    "news": {
     "score": 0,
     "heads": [
-     "Bitcoin crash prompted four firms to sell or hand over 1,100 BTC to repay loans",
-     "Ionic Digital sells remaining Bitcoin for $175M to fund data center push",
-     "Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
-     "Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography"
+     "Beyond bitcoin: How Wall Street’s biggest firms are shaping their crypto plans for 2027",
+     "Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
+     "Should Bitcoin honor old keys if quantum computers can forge signatures?"
     ]
    },
    "bt": {
@@ -185,9 +184,9 @@
    },
    "key": "BTCUSDT-4h-bb-30-25-3-4.5",
    "llm": {
-    "score": 0.66,
+    "score": 0.33,
     "risk": "low",
-    "note": "sentiment +0.66 su 4 titoli"
+    "note": "sentiment +0.33 su 3 titoli"
    }
   }
  ],
