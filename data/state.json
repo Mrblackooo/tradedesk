@@ -1,10 +1,10 @@
 {
- "updated": 1796763330749,
+ "updated": 1796794261812,
  "riskPct": 0.5,
  "blackout": null,
  "minPaper": 10,
  "scannedAt": "2026-12-08T14:00:12.050Z",
- "briefing": "Sentiment delle ultime 6 ore (modello FinBERT) – BTC: neutro (+0.33).",
+ "briefing": "Sentiment delle ultime 6 ore (modello FinBERT) – BTC: neutro (-0.01).",
  "signals": [
   {
    "sym": "BNBUSDT",
@@ -13,7 +13,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1795795199999,
-   "price": 447.21,
+   "price": 446.39,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -42,10 +42,10 @@
    "dir": "LONG",
    "action": "ATTIVO",
    "since": 1796594399999,
-   "price": 35.3,
+   "price": 34.47,
    "entry": 34.63,
-   "sl": 33.37479559930502,
-   "tp": 37.14040880138998,
+   "sl": 33.37479559930501,
+   "tp": 37.14040880138999,
    "size": 13.8,
    "news": {
     "score": 0,
@@ -71,7 +71,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1794700799999,
-   "price": 5.718,
+   "price": 5.656,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -100,7 +100,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 0.04904,
+   "price": 0.04833,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -129,7 +129,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 60.02,
+   "price": 59.61,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -158,7 +158,7 @@
    "dir": "FLAT",
    "action": "FLAT",
    "since": 1796299199999,
-   "price": 47554.79,
+   "price": 47621.15,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -166,9 +166,8 @@
    "news": {
     "score": 0,
     "heads": [
-     "Beyond bitcoin: How Wall Street’s biggest firms are shaping their crypto plans for 2027",
-     "Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
-     "Should Bitcoin honor old keys if quantum computers can forge signatures?"
+     "How a 50 BTC transfer sparked a dispute over Polymarket's $21 million 'Satoshi moves bitcoin' bet",
+     "GameStop empties Bitcoin holdings less than 18 months after first buy"
     ]
    },
    "bt": {
@@ -184,9 +183,9 @@
    },
    "key": "BTCUSDT-4h-bb-30-25-3-4.5",
    "llm": {
-    "score": 0.33,
+    "score": -0.01,
     "risk": "low",
-    "note": "sentiment +0.33 su 3 titoli"
+    "note": "sentiment -0.01 su 2 titoli"
    }
   }
  ],
