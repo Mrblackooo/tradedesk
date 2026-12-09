@@ -1,32 +1,35 @@
 {
- "updated": 1796794261812,
+ "updated": 1796843972574,
  "riskPct": 0.5,
- "blackout": null,
+ "blackout": {
+  "title": "Federal Funds Rate",
+  "t": 1796842800000
+ },
  "minPaper": 10,
- "scannedAt": "2026-12-08T14:00:12.050Z",
- "briefing": "Sentiment delle ultime 6 ore (modello FinBERT) – BTC: neutro (-0.01).",
+ "scannedAt": "2026-12-09T16:02:27.572Z",
+ "briefing": "Sentiment delle ultime 6 ore (modello FinBERT) – SOL: neutro (+0.32); BTC: neutro (+0.39).",
  "signals": [
   {
    "sym": "BNBUSDT",
    "tf": "1h",
    "strat": "RSI 35/70 SL1.5/TP2 ATR",
-   "dir": "FLAT",
-   "action": "FLAT (SL/TP colpito)",
-   "since": 1795795199999,
-   "price": 446.39,
-   "entry": null,
-   "sl": null,
-   "tp": null,
-   "size": null,
+   "dir": "SHORT",
+   "action": "IN ATTESA (evento macro)",
+   "since": 1796828399999,
+   "price": 452.25,
+   "entry": 464.61,
+   "sl": 471.84427708808107,
+   "tp": 454.964297215892,
+   "size": 32.1,
    "news": {
     "score": 0,
     "heads": []
    },
    "bt": {
-    "wrTest": 0.647,
-    "t": 1.26,
+    "wrTest": 0.588,
+    "t": 1.15,
     "n": 17,
-    "sharpeTest": 2.67
+    "sharpeTest": 2.47
    },
    "stage": "osservazione",
    "proof": {
@@ -39,23 +42,23 @@
    "sym": "LTCUSDT",
    "tf": "1h",
    "strat": "Incrocio SMA 20/50 SL2/TP4 ATR",
-   "dir": "LONG",
-   "action": "ATTIVO",
-   "since": 1796594399999,
-   "price": 34.47,
-   "entry": 34.63,
-   "sl": 33.37479559930501,
-   "tp": 37.14040880138999,
-   "size": 13.8,
+   "dir": "FLAT",
+   "action": "FLAT (SL/TP colpito)",
+   "since": 1796810399999,
+   "price": 35.39,
+   "entry": null,
+   "sl": null,
+   "tp": null,
+   "size": null,
    "news": {
     "score": 0,
     "heads": []
    },
    "bt": {
-    "wrTest": 0.622,
-    "t": 2.34,
+    "wrTest": 0.568,
+    "t": 1.85,
     "n": 37,
-    "sharpeTest": 4.97
+    "sharpeTest": 3.96
    },
    "stage": "osservazione",
    "proof": {
@@ -71,7 +74,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1794700799999,
-   "price": 5.656,
+   "price": 5.745,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -82,9 +85,9 @@
    },
    "bt": {
     "wrTest": 0.48,
-    "t": 2.08,
+    "t": 2.1,
     "n": 25,
-    "sharpeTest": 1.63
+    "sharpeTest": 1.58
    },
    "stage": "osservazione",
    "proof": {
@@ -100,7 +103,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 0.04833,
+   "price": 0.04849,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -129,14 +132,16 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 59.61,
+   "price": 61.21,
    "entry": null,
    "sl": null,
    "tp": null,
    "size": null,
    "news": {
     "score": 0,
-    "heads": []
+    "heads": [
+     "Solana aims to get ahead of quantum threats, with Mastercard, Stripe, Coinbase on board"
+    ]
    },
    "bt": {
     "wrTest": 0.545,
@@ -149,7 +154,12 @@
     "n": 0,
     "avgR": null
    },
-   "key": "SOLUSDT-1d-sma-20-30-2-3"
+   "key": "SOLUSDT-1d-sma-20-30-2-3",
+   "llm": {
+    "score": 0.32,
+    "risk": "low",
+    "note": "sentiment +0.32 su 1 titoli"
+   }
   },
   {
    "sym": "BTCUSDT",
@@ -158,16 +168,18 @@
    "dir": "FLAT",
    "action": "FLAT",
    "since": 1796299199999,
-   "price": 47621.15,
+   "price": 49802.37,
    "entry": null,
    "sl": null,
    "tp": null,
    "size": null,
    "news": {
-    "score": 0,
+    "score": 1,
     "heads": [
-     "How a 50 BTC transfer sparked a dispute over Polymarket's $21 million 'Satoshi moves bitcoin' bet",
-     "GameStop empties Bitcoin holdings less than 18 months after first buy"
+     "Bitcoin and Ethereum’s quantum race will heat up in 2027. Here’s what insiders expect",
+     "Bitcoin reclaims $50K as markets await Fed rate decision",
+     "Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines",
+     "Bitcoin’s race to PQAI: Will it upgrade in time?"
     ]
    },
    "bt": {
@@ -183,9 +195,9 @@
    },
    "key": "BTCUSDT-4h-bb-30-25-3-4.5",
    "llm": {
-    "score": -0.01,
+    "score": 0.39,
     "risk": "low",
-    "note": "sentiment -0.01 su 2 titoli"
+    "note": "sentiment +0.39 su 4 titoli"
    }
   }
  ],
