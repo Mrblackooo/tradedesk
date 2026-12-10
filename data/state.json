@@ -1,26 +1,23 @@
 {
- "updated": 1796843972574,
+ "updated": 1796890874857,
  "riskPct": 0.5,
- "blackout": {
-  "title": "Federal Funds Rate",
-  "t": 1796842800000
- },
+ "blackout": null,
  "minPaper": 10,
  "scannedAt": "2026-12-09T16:02:27.572Z",
- "briefing": "Sentiment delle ultime 6 ore (modello FinBERT) – SOL: neutro (+0.32); BTC: neutro (+0.39).",
+ "briefing": "Sentiment delle ultime 6 ore (modello FinBERT) – BTC: neutro (+0.34).",
  "signals": [
   {
    "sym": "BNBUSDT",
    "tf": "1h",
    "strat": "RSI 35/70 SL1.5/TP2 ATR",
-   "dir": "SHORT",
-   "action": "IN ATTESA (evento macro)",
-   "since": 1796828399999,
-   "price": 452.25,
-   "entry": 464.61,
-   "sl": 471.84427708808107,
-   "tp": 454.964297215892,
-   "size": 32.1,
+   "dir": "FLAT",
+   "action": "FLAT (SL/TP colpito)",
+   "since": 1796846399999,
+   "price": 448.34,
+   "entry": null,
+   "sl": null,
+   "tp": null,
+   "size": null,
    "news": {
     "score": 0,
     "heads": []
@@ -42,14 +39,14 @@
    "sym": "LTCUSDT",
    "tf": "1h",
    "strat": "Incrocio SMA 20/50 SL2/TP4 ATR",
-   "dir": "FLAT",
-   "action": "FLAT (SL/TP colpito)",
-   "since": 1796810399999,
-   "price": 35.39,
-   "entry": null,
-   "sl": null,
-   "tp": null,
-   "size": null,
+   "dir": "LONG",
+   "action": "ATTIVO",
+   "since": 1796849999999,
+   "price": 36.05,
+   "entry": 35.74,
+   "sl": 34.77979645274306,
+   "tp": 37.66040709451389,
+   "size": 18.6,
    "news": {
     "score": 0,
     "heads": []
@@ -74,7 +71,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1794700799999,
-   "price": 5.745,
+   "price": 5.749,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -103,7 +100,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 0.04849,
+   "price": 0.0487,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -132,16 +129,14 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 61.21,
+   "price": 60.27,
    "entry": null,
    "sl": null,
    "tp": null,
    "size": null,
    "news": {
     "score": 0,
-    "heads": [
-     "Solana aims to get ahead of quantum threats, with Mastercard, Stripe, Coinbase on board"
-    ]
+    "heads": []
    },
    "bt": {
     "wrTest": 0.545,
@@ -154,12 +149,7 @@
     "n": 0,
     "avgR": null
    },
-   "key": "SOLUSDT-1d-sma-20-30-2-3",
-   "llm": {
-    "score": 0.32,
-    "risk": "low",
-    "note": "sentiment +0.32 su 1 titoli"
-   }
+   "key": "SOLUSDT-1d-sma-20-30-2-3"
   },
   {
    "sym": "BTCUSDT",
@@ -168,18 +158,17 @@
    "dir": "FLAT",
    "action": "FLAT",
    "since": 1796299199999,
-   "price": 49802.37,
+   "price": 48289.02,
    "entry": null,
    "sl": null,
    "tp": null,
    "size": null,
    "news": {
-    "score": 1,
+    "score": 0,
     "heads": [
-     "Bitcoin and Ethereum’s quantum race will heat up in 2027. Here’s what insiders expect",
-     "Bitcoin reclaims $50K as markets await Fed rate decision",
-     "Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines",
-     "Bitcoin’s race to PQAI: Will it upgrade in time?"
+     "This $137 desktop bitcoin miner offers a one-in-25,400 annual shot at $150,000",
+     "New Lummis bill would bar bitcoin ETFs from ditching coins after a quantum fork",
+     "Bitcoin falls back to $49,000 ahead of U.S. CPI inflation report"
     ]
    },
    "bt": {
@@ -195,9 +184,9 @@
    },
    "key": "BTCUSDT-4h-bb-30-25-3-4.5",
    "llm": {
-    "score": 0.39,
+    "score": 0.34,
     "risk": "low",
-    "note": "sentiment +0.39 su 4 titoli"
+    "note": "sentiment +0.34 su 3 titoli"
    }
   }
  ],
