@@ -1,10 +1,10 @@
 {
- "updated": 1796890874857,
+ "updated": 1796953257019,
  "riskPct": 0.5,
  "blackout": null,
  "minPaper": 10,
- "scannedAt": "2026-12-09T16:02:27.572Z",
- "briefing": "Sentiment delle ultime 6 ore (modello FinBERT) – BTC: neutro (+0.34).",
+ "scannedAt": "2026-12-10T17:49:33.735Z",
+ "briefing": "Sentiment delle ultime 6 ore (modello FinBERT) – BTC: negativo (-1.5).",
  "signals": [
   {
    "sym": "BNBUSDT",
@@ -13,7 +13,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1796846399999,
-   "price": 448.34,
+   "price": 443.9,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -23,10 +23,10 @@
     "heads": []
    },
    "bt": {
-    "wrTest": 0.588,
-    "t": 1.15,
+    "wrTest": 0.647,
+    "t": 1.51,
     "n": 17,
-    "sharpeTest": 2.47
+    "sharpeTest": 3.25
    },
    "stage": "osservazione",
    "proof": {
@@ -42,7 +42,7 @@
    "dir": "LONG",
    "action": "ATTIVO",
    "since": 1796849999999,
-   "price": 36.05,
+   "price": 36.53,
    "entry": 35.74,
    "sl": 34.77979645274306,
    "tp": 37.66040709451389,
@@ -52,10 +52,10 @@
     "heads": []
    },
    "bt": {
-    "wrTest": 0.568,
-    "t": 1.85,
-    "n": 37,
-    "sharpeTest": 3.96
+    "wrTest": 0.553,
+    "t": 1.84,
+    "n": 38,
+    "sharpeTest": 3.89
    },
    "stage": "osservazione",
    "proof": {
@@ -71,7 +71,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1794700799999,
-   "price": 5.749,
+   "price": 5.638,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -100,7 +100,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 0.0487,
+   "price": 0.04745,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -129,7 +129,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 60.27,
+   "price": 58.4,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -158,17 +158,17 @@
    "dir": "FLAT",
    "action": "FLAT",
    "since": 1796299199999,
-   "price": 48289.02,
+   "price": 47244.22,
    "entry": null,
    "sl": null,
    "tp": null,
    "size": null,
    "news": {
-    "score": 0,
+    "score": 1,
     "heads": [
-     "This $137 desktop bitcoin miner offers a one-in-25,400 annual shot at $150,000",
-     "New Lummis bill would bar bitcoin ETFs from ditching coins after a quantum fork",
-     "Bitcoin falls back to $49,000 ahead of U.S. CPI inflation report"
+     "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading",
+     "Ledger users warned of potential Bitcoin Taproot security flaw",
+     "Coinbase sets January deadline for Bitcoin quantum security upgrades"
     ]
    },
    "bt": {
@@ -184,9 +184,9 @@
    },
    "key": "BTCUSDT-4h-bb-30-25-3-4.5",
    "llm": {
-    "score": 0.34,
+    "score": -1.5,
     "risk": "low",
-    "note": "sentiment +0.34 su 3 titoli"
+    "note": "sentiment -1.5 su 3 titoli"
    }
   }
  ],
