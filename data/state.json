@@ -1,10 +1,10 @@
 {
- "updated": 1797009077716,
+ "updated": 1797065268153,
  "riskPct": 0.5,
  "blackout": null,
  "minPaper": 10,
- "scannedAt": "2026-12-10T17:49:33.735Z",
- "briefing": "Sentiment delle ultime 6 ore (modello FinBERT) – BTC: neutro (-0.41).",
+ "scannedAt": "2026-12-11T19:06:46.962Z",
+ "briefing": null,
  "signals": [
   {
    "sym": "BNBUSDT",
@@ -13,7 +13,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1797004799999,
-   "price": 444.85,
+   "price": 449.24,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -23,10 +23,10 @@
     "heads": []
    },
    "bt": {
-    "wrTest": 0.647,
-    "t": 1.51,
-    "n": 17,
-    "sharpeTest": 3.25
+    "wrTest": 0.667,
+    "t": 1.81,
+    "n": 18,
+    "sharpeTest": 3.8
    },
    "stage": "osservazione",
    "proof": {
@@ -42,7 +42,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1797004799999,
-   "price": 39.39,
+   "price": 38.47,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -52,10 +52,10 @@
     "heads": []
    },
    "bt": {
-    "wrTest": 0.553,
-    "t": 1.84,
+    "wrTest": 0.579,
+    "t": 2.08,
     "n": 38,
-    "sharpeTest": 3.89
+    "sharpeTest": 4.41
    },
    "stage": "osservazione",
    "proof": {
@@ -71,7 +71,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1794700799999,
-   "price": 5.665,
+   "price": 5.862,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -84,7 +84,7 @@
     "wrTest": 0.48,
     "t": 2.1,
     "n": 25,
-    "sharpeTest": 1.58
+    "sharpeTest": 1.52
    },
    "stage": "osservazione",
    "proof": {
@@ -100,7 +100,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 0.04694,
+   "price": 0.04778,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -113,7 +113,7 @@
     "wrTest": 0.7,
     "t": 2.38,
     "n": 20,
-    "sharpeTest": 1.85
+    "sharpeTest": 1.84
    },
    "stage": "osservazione",
    "proof": {
@@ -129,7 +129,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 57.04,
+   "price": 57.76,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -158,19 +158,14 @@
    "dir": "FLAT",
    "action": "FLAT",
    "since": 1796299199999,
-   "price": 47005.93,
+   "price": 47517.14,
    "entry": null,
    "sl": null,
    "tp": null,
    "size": null,
    "news": {
     "score": 0,
-    "heads": [
-     "AI is solving the math that once seemed impossible. What does that mean for Bitcoin in 2027?",
-     "Reports of bitcoin's death have always been greatly exaggerated",
-     "Bitcoin trades at 33% below its long-term trend, other assets are faring worse",
-     "Ledger says Bitcoin Taproot flaw was patched in November"
-    ]
+    "heads": []
    },
    "bt": {
     "wrTest": 0.759,
@@ -183,12 +178,7 @@
     "n": 0,
     "avgR": null
    },
-   "key": "BTCUSDT-4h-bb-30-25-3-4.5",
-   "llm": {
-    "score": -0.41,
-    "risk": "low",
-    "note": "sentiment -0.41 su 4 titoli"
-   }
+   "key": "BTCUSDT-4h-bb-30-25-3-4.5"
   }
  ],
  "paper": {
