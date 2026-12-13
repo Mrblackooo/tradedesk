@@ -1,10 +1,10 @@
 {
- "updated": 1797122212849,
+ "updated": 1797169774628,
  "riskPct": 0.5,
  "blackout": null,
  "minPaper": 10,
  "scannedAt": "2026-12-12T17:50:07.423Z",
- "briefing": "Sentiment delle ultime 6 ore (modello FinBERT) – BTC: neutro (-0.34).",
+ "briefing": null,
  "signals": [
   {
    "sym": "LTCUSDT",
@@ -13,7 +13,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1797004799999,
-   "price": 40.25,
+   "price": 39.62,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -42,7 +42,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1797004799999,
-   "price": 451.04,
+   "price": 452.18,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -71,7 +71,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1794700799999,
-   "price": 5.743,
+   "price": 5.837,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -100,7 +100,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 0.04779,
+   "price": 0.04808,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -129,7 +129,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 57.37,
+   "price": 57.55,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -158,16 +158,14 @@
    "dir": "FLAT",
    "action": "FLAT",
    "since": 1796299199999,
-   "price": 47700.42,
+   "price": 48039.51,
    "entry": null,
    "sl": null,
    "tp": null,
    "size": null,
    "news": {
-    "score": -1,
-    "heads": [
-     "Bitcoin staking pioneer Babylon sees deposits plunge 92% in 17 days as Kraken exits"
-    ]
+    "score": 0,
+    "heads": []
    },
    "bt": {
     "wrTest": 0.759,
@@ -180,12 +178,7 @@
     "n": 0,
     "avgR": null
    },
-   "key": "BTCUSDT-4h-bb-30-25-3-4.5",
-   "llm": {
-    "score": -0.34,
-    "risk": "low",
-    "note": "sentiment -0.34 su 1 titoli"
-   }
+   "key": "BTCUSDT-4h-bb-30-25-3-4.5"
   }
  ],
  "paper": {
