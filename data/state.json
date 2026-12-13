@@ -1,11 +1,40 @@
 {
- "updated": 1797065268153,
+ "updated": 1797122212849,
  "riskPct": 0.5,
  "blackout": null,
  "minPaper": 10,
- "scannedAt": "2026-12-11T19:06:46.962Z",
- "briefing": null,
+ "scannedAt": "2026-12-12T17:50:07.423Z",
+ "briefing": "Sentiment delle ultime 6 ore (modello FinBERT) – BTC: neutro (-0.34).",
  "signals": [
+  {
+   "sym": "LTCUSDT",
+   "tf": "1h",
+   "strat": "Incrocio SMA 20/50 SL2/TP4 ATR",
+   "dir": "FLAT",
+   "action": "FLAT (SL/TP colpito)",
+   "since": 1797004799999,
+   "price": 40.25,
+   "entry": null,
+   "sl": null,
+   "tp": null,
+   "size": null,
+   "news": {
+    "score": 0,
+    "heads": []
+   },
+   "bt": {
+    "wrTest": 0.579,
+    "t": 1.96,
+    "n": 38,
+    "sharpeTest": 4.19
+   },
+   "stage": "osservazione",
+   "proof": {
+    "n": 2,
+    "avgR": -1.09
+   },
+   "key": "LTCUSDT-1h-sma-20-50-2-4"
+  },
   {
    "sym": "BNBUSDT",
    "tf": "1h",
@@ -13,7 +42,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1797004799999,
-   "price": 449.24,
+   "price": 451.04,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -36,42 +65,13 @@
    "key": "BNBUSDT-1h-rsi-35-70-1.5-2"
   },
   {
-   "sym": "LTCUSDT",
-   "tf": "1h",
-   "strat": "Incrocio SMA 20/50 SL2/TP4 ATR",
-   "dir": "FLAT",
-   "action": "FLAT (SL/TP colpito)",
-   "since": 1797004799999,
-   "price": 38.47,
-   "entry": null,
-   "sl": null,
-   "tp": null,
-   "size": null,
-   "news": {
-    "score": 0,
-    "heads": []
-   },
-   "bt": {
-    "wrTest": 0.579,
-    "t": 2.08,
-    "n": 38,
-    "sharpeTest": 4.41
-   },
-   "stage": "osservazione",
-   "proof": {
-    "n": 2,
-    "avgR": -1.09
-   },
-   "key": "LTCUSDT-1h-sma-20-50-2-4"
-  },
-  {
    "sym": "AVAXUSDT",
    "tf": "1d",
    "strat": "Incrocio SMA 5/50 SL2/TP3 ATR",
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1794700799999,
-   "price": 5.862,
+   "price": 5.743,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -84,7 +84,7 @@
     "wrTest": 0.48,
     "t": 2.1,
     "n": 25,
-    "sharpeTest": 1.52
+    "sharpeTest": 1.55
    },
    "stage": "osservazione",
    "proof": {
@@ -100,7 +100,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 0.04778,
+   "price": 0.04779,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -129,7 +129,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 57.76,
+   "price": 57.37,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -140,9 +140,9 @@
    },
    "bt": {
     "wrTest": 0.545,
-    "t": 2.04,
+    "t": 2.01,
     "n": 22,
-    "sharpeTest": 1.56
+    "sharpeTest": 1.52
    },
    "stage": "osservazione",
    "proof": {
@@ -158,14 +158,16 @@
    "dir": "FLAT",
    "action": "FLAT",
    "since": 1796299199999,
-   "price": 47517.14,
+   "price": 47700.42,
    "entry": null,
    "sl": null,
    "tp": null,
    "size": null,
    "news": {
-    "score": 0,
-    "heads": []
+    "score": -1,
+    "heads": [
+     "Bitcoin staking pioneer Babylon sees deposits plunge 92% in 17 days as Kraken exits"
+    ]
    },
    "bt": {
     "wrTest": 0.759,
@@ -178,7 +180,12 @@
     "n": 0,
     "avgR": null
    },
-   "key": "BTCUSDT-4h-bb-30-25-3-4.5"
+   "key": "BTCUSDT-4h-bb-30-25-3-4.5",
+   "llm": {
+    "score": -0.34,
+    "risk": "low",
+    "note": "sentiment -0.34 su 1 titoli"
+   }
   }
  ],
  "paper": {
