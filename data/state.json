@@ -1,10 +1,10 @@
 {
- "updated": 1797169774628,
+ "updated": 1797223205860,
  "riskPct": 0.5,
  "blackout": null,
  "minPaper": 10,
- "scannedAt": "2026-12-12T17:50:07.423Z",
- "briefing": null,
+ "scannedAt": "2026-12-13T17:08:33.410Z",
+ "briefing": "Sentiment delle ultime 6 ore (modello FinBERT) – BTC: neutro (-0.46).",
  "signals": [
   {
    "sym": "LTCUSDT",
@@ -13,7 +13,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1797004799999,
-   "price": 39.62,
+   "price": 40.32,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -23,10 +23,10 @@
     "heads": []
    },
    "bt": {
-    "wrTest": 0.579,
-    "t": 1.96,
-    "n": 38,
-    "sharpeTest": 4.19
+    "wrTest": 0.568,
+    "t": 1.9,
+    "n": 37,
+    "sharpeTest": 4.06
    },
    "stage": "osservazione",
    "proof": {
@@ -42,7 +42,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1797004799999,
-   "price": 452.18,
+   "price": 445.5,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -71,7 +71,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1794700799999,
-   "price": 5.837,
+   "price": 5.752,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -94,13 +94,42 @@
    "key": "AVAXUSDT-1d-sma-5-50-2-3"
   },
   {
+   "sym": "SOLUSDT",
+   "tf": "1d",
+   "strat": "Incrocio SMA 20/30 SL2/TP3 ATR",
+   "dir": "FLAT",
+   "action": "FLAT (SL/TP colpito)",
+   "since": 1793923199999,
+   "price": 57.97,
+   "entry": null,
+   "sl": null,
+   "tp": null,
+   "size": null,
+   "news": {
+    "score": 0,
+    "heads": []
+   },
+   "bt": {
+    "wrTest": 0.545,
+    "t": 1.96,
+    "n": 22,
+    "sharpeTest": 1.48
+   },
+   "stage": "osservazione",
+   "proof": {
+    "n": 0,
+    "avgR": null
+   },
+   "key": "SOLUSDT-1d-sma-20-30-2-3"
+  },
+  {
    "sym": "DOGEUSDT",
    "tf": "1d",
    "strat": "Incrocio SMA 5/80 SL1/TP2 ATR",
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 0.04808,
+   "price": 0.04821,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -123,49 +152,24 @@
    "key": "DOGEUSDT-1d-sma-5-80-1-2"
   },
   {
-   "sym": "SOLUSDT",
-   "tf": "1d",
-   "strat": "Incrocio SMA 20/30 SL2/TP3 ATR",
-   "dir": "FLAT",
-   "action": "FLAT (SL/TP colpito)",
-   "since": 1793923199999,
-   "price": 57.55,
-   "entry": null,
-   "sl": null,
-   "tp": null,
-   "size": null,
-   "news": {
-    "score": 0,
-    "heads": []
-   },
-   "bt": {
-    "wrTest": 0.545,
-    "t": 2.01,
-    "n": 22,
-    "sharpeTest": 1.52
-   },
-   "stage": "osservazione",
-   "proof": {
-    "n": 0,
-    "avgR": null
-   },
-   "key": "SOLUSDT-1d-sma-20-30-2-3"
-  },
-  {
    "sym": "BTCUSDT",
    "tf": "4h",
    "strat": "Bollinger 30/25 SL3/TP4.5 ATR",
    "dir": "FLAT",
    "action": "FLAT",
    "since": 1796299199999,
-   "price": 48039.51,
+   "price": 47296.23,
    "entry": null,
    "sl": null,
    "tp": null,
    "size": null,
    "news": {
     "score": 0,
-    "heads": []
+    "heads": [
+     "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
+     "Bitcoin snaps 9-week losing streak with nearly 3% gain",
+     "Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest"
+    ]
    },
    "bt": {
     "wrTest": 0.759,
@@ -178,7 +182,12 @@
     "n": 0,
     "avgR": null
    },
-   "key": "BTCUSDT-4h-bb-30-25-3-4.5"
+   "key": "BTCUSDT-4h-bb-30-25-3-4.5",
+   "llm": {
+    "score": -0.46,
+    "risk": "low",
+    "note": "sentiment -0.46 su 3 titoli"
+   }
   }
  ],
  "paper": {
