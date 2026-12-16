@@ -1,32 +1,32 @@
 {
- "updated": 1797406195709,
+ "updated": 1797445016730,
  "riskPct": 0.5,
  "blackout": null,
  "minPaper": 10,
- "scannedAt": "2026-12-15T22:45:15.266Z",
- "briefing": "Sentiment delle ultime 6 ore (modello FinBERT) – ETH: neutro (+0.13).",
+ "scannedAt": "2026-12-16T14:00:52.269Z",
+ "briefing": "Sentiment delle ultime 6 ore (modello FinBERT) – ETH: neutro (+0.15).",
  "signals": [
   {
    "sym": "LTCUSDT",
    "tf": "1h",
    "strat": "Incrocio SMA 20/50 SL2/TP4 ATR",
-   "dir": "LONG",
-   "action": "ATTIVO",
-   "since": 1797389999999,
-   "price": 41.91,
-   "entry": 42.12,
-   "sl": 40.65664141461593,
-   "tp": 45.04671717076813,
-   "size": 14.4,
+   "dir": "FLAT",
+   "action": "FLAT (SL/TP colpito)",
+   "since": 1797425999999,
+   "price": 40.46,
+   "entry": null,
+   "sl": null,
+   "tp": null,
+   "size": null,
    "news": {
     "score": 0,
     "heads": []
    },
    "bt": {
-    "wrTest": 0.553,
-    "t": 1.63,
+    "wrTest": 0.526,
+    "t": 1.26,
     "n": 38,
-    "sharpeTest": 3.5
+    "sharpeTest": 2.75
    },
    "stage": "osservazione",
    "proof": {
@@ -42,7 +42,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1797004799999,
-   "price": 431.12,
+   "price": 417.1,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -52,10 +52,10 @@
     "heads": []
    },
    "bt": {
-    "wrTest": 0.667,
-    "t": 1.81,
-    "n": 18,
-    "sharpeTest": 3.8
+    "wrTest": 0.647,
+    "t": 1.65,
+    "n": 17,
+    "sharpeTest": 3.54
    },
    "stage": "osservazione",
    "proof": {
@@ -71,7 +71,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1797289199999,
-   "price": 1393.4,
+   "price": 1316.02,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -79,7 +79,8 @@
    "news": {
     "score": 0,
     "heads": [
-     "Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says"
+     "Ether's slump leaves Tether's USDT as crypto's second-largest token",
+     "Ethereum staking holds up despite 1.5M ETH exit queue: Figment"
     ]
    },
    "bt": {
@@ -95,9 +96,9 @@
    },
    "key": "ETHUSDT-1h-rsi-35-70-3-4.5",
    "llm": {
-    "score": 0.13,
+    "score": 0.15,
     "risk": "low",
-    "note": "sentiment +0.13 su 1 titoli"
+    "note": "sentiment +0.15 su 2 titoli"
    }
   },
   {
@@ -107,7 +108,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1794700799999,
-   "price": 5.58,
+   "price": 5.482,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -136,7 +137,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 55.36,
+   "price": 53.04,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -165,7 +166,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 0.04417,
+   "price": 0.0428,
    "entry": null,
    "sl": null,
    "tp": null,
