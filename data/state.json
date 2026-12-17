@@ -1,23 +1,23 @@
 {
- "updated": 1797511771650,
+ "updated": 1797530755059,
  "riskPct": 0.5,
  "blackout": null,
  "minPaper": 10,
  "scannedAt": "2026-12-17T09:22:16.124Z",
- "briefing": "Sentiment delle ultime 6 ore (modello FinBERT) – SOL: neutro (+0.39).",
+ "briefing": null,
  "signals": [
   {
    "sym": "LTCUSDT",
    "tf": "1h",
    "strat": "Incrocio SMA 20/50 SL2/TP4 ATR",
-   "dir": "SHORT",
-   "action": "ATTIVO",
-   "since": 1797497999999,
-   "price": 41.46,
-   "entry": 40.09,
-   "sl": 41.18927003021185,
-   "tp": 37.89145993957631,
-   "size": 18.2,
+   "dir": "FLAT",
+   "action": "FLAT (SL/TP colpito)",
+   "since": 1797512399999,
+   "price": 41.26,
+   "entry": null,
+   "sl": null,
+   "tp": null,
+   "size": null,
    "news": {
     "score": 0,
     "heads": []
@@ -39,14 +39,14 @@
    "sym": "BNBUSDT",
    "tf": "1h",
    "strat": "RSI 35/70 SL1.5/TP2 ATR",
-   "dir": "FLAT",
-   "action": "FLAT (SL/TP colpito)",
-   "since": 1797004799999,
-   "price": 437.6,
-   "entry": null,
-   "sl": null,
-   "tp": null,
-   "size": null,
+   "dir": "SHORT",
+   "action": "ATTIVO",
+   "since": 1797519599999,
+   "price": 445.1,
+   "entry": 442.6,
+   "sl": 448.3810214056789,
+   "tp": 434.89197145909486,
+   "size": 38.3,
    "news": {
     "score": 0,
     "heads": []
@@ -68,14 +68,14 @@
    "sym": "ETHUSDT",
    "tf": "1h",
    "strat": "RSI 35/70 SL3/TP4.5 ATR",
-   "dir": "SHORT",
-   "action": "ATTIVO",
-   "since": 1797508799999,
-   "price": 1441.13,
-   "entry": 1434.62,
-   "sl": 1479.7110377806985,
-   "tp": 1366.983443328952,
-   "size": 15.9,
+   "dir": "FLAT",
+   "action": "FLAT (SL/TP colpito)",
+   "since": 1797519599999,
+   "price": 1489.07,
+   "entry": null,
+   "sl": null,
+   "tp": null,
+   "size": null,
    "news": {
     "score": 0,
     "heads": []
@@ -88,8 +88,8 @@
    },
    "stage": "osservazione",
    "proof": {
-    "n": 0,
-    "avgR": null
+    "n": 1,
+    "avgR": -1.05
    },
    "key": "ETHUSDT-1h-rsi-35-70-3-4.5"
   },
@@ -100,7 +100,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1794700799999,
-   "price": 5.952,
+   "price": 6.038,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -129,16 +129,14 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 57,
+   "price": 58.33,
    "entry": null,
    "sl": null,
    "tp": null,
    "size": null,
    "news": {
     "score": 0,
-    "heads": [
-     "Solana co-founder eyes quantum-resistant block finality in Q1 2027"
-    ]
+    "heads": []
    },
    "bt": {
     "wrTest": 0.524,
@@ -151,12 +149,7 @@
     "n": 0,
     "avgR": null
    },
-   "key": "SOLUSDT-1d-sma-20-30-2-3",
-   "llm": {
-    "score": 0.39,
-    "risk": "low",
-    "note": "sentiment +0.39 su 1 titoli"
-   }
+   "key": "SOLUSDT-1d-sma-20-30-2-3"
   },
   {
    "sym": "DOGEUSDT",
@@ -165,7 +158,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 0.04612,
+   "price": 0.04757,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -189,10 +182,10 @@
   }
  ],
  "paper": {
-  "n": 29,
-  "wr": 0.31,
-  "avgR": -0.31,
-  "sumPct": 8.61
+  "n": 30,
+  "wr": 0.3,
+  "avgR": -0.34,
+  "sumPct": 5.31
  },
  "recent": [
   {
@@ -206,9 +199,13 @@
    "tp": 1366.983443328952,
    "slPct": 3.143,
    "t0": 1797508799999,
-   "status": "open",
+   "status": "sl",
    "news": 0,
-   "blackout": false
+   "blackout": false,
+   "exit": 1479.7110377806985,
+   "t1": 1797516000000,
+   "pct": -3.303,
+   "r": -1.05
   },
   {
    "id": "LTCUSDT-1h-1796025599999",
