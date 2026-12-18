@@ -1,10 +1,10 @@
 {
- "updated": 1797556943643,
+ "updated": 1797577547710,
  "riskPct": 0.5,
  "blackout": null,
  "minPaper": 10,
  "scannedAt": "2026-12-17T09:22:16.124Z",
- "briefing": "Sentiment delle ultime 6 ore (modello FinBERT) – ETH: neutro (+0.19); SOL: neutro (+0.19).",
+ "briefing": "Sentiment delle ultime 6 ore (modello FinBERT) – ETH: neutro (+0.35).",
  "signals": [
   {
    "sym": "LTCUSDT",
@@ -13,7 +13,7 @@
    "dir": "LONG",
    "action": "ATTIVO",
    "since": 1797551999999,
-   "price": 41.18,
+   "price": 40.69,
    "entry": 41.07,
    "sl": 39.787416415079775,
    "tp": 43.63516716984045,
@@ -42,7 +42,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1797551999999,
-   "price": 439.2,
+   "price": 432.2,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -71,15 +71,15 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1797519599999,
-   "price": 1450.71,
+   "price": 1431.73,
    "entry": null,
    "sl": null,
    "tp": null,
    "size": null,
    "news": {
-    "score": 0,
+    "score": 1,
     "heads": [
-     "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base"
+     "Crypto firms make case for flexibility in Ethereum’s quantum upgrade"
     ]
    },
    "bt": {
@@ -95,9 +95,9 @@
    },
    "key": "ETHUSDT-1h-rsi-35-70-3-4.5",
    "llm": {
-    "score": 0.19,
+    "score": 0.35,
     "risk": "low",
-    "note": "sentiment +0.19 su 1 titoli"
+    "note": "sentiment +0.35 su 1 titoli"
    }
   },
   {
@@ -107,7 +107,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1794700799999,
-   "price": 5.983,
+   "price": 5.912,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -136,16 +136,14 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 56.34,
+   "price": 55.75,
    "entry": null,
    "sl": null,
    "tp": null,
    "size": null,
    "news": {
     "score": 0,
-    "heads": [
-     "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base"
-    ]
+    "heads": []
    },
    "bt": {
     "wrTest": 0.524,
@@ -158,12 +156,7 @@
     "n": 0,
     "avgR": null
    },
-   "key": "SOLUSDT-1d-sma-20-30-2-3",
-   "llm": {
-    "score": 0.19,
-    "risk": "low",
-    "note": "sentiment +0.19 su 1 titoli"
-   }
+   "key": "SOLUSDT-1d-sma-20-30-2-3"
   },
   {
    "sym": "DOGEUSDT",
@@ -172,7 +165,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 0.04636,
+   "price": 0.04596,
    "entry": null,
    "sl": null,
    "tp": null,
