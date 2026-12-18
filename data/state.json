@@ -1,10 +1,10 @@
 {
- "updated": 1797577547710,
+ "updated": 1797601551402,
  "riskPct": 0.5,
  "blackout": null,
  "minPaper": 10,
- "scannedAt": "2026-12-17T09:22:16.124Z",
- "briefing": "Sentiment delle ultime 6 ore (modello FinBERT) – ETH: neutro (+0.35).",
+ "scannedAt": "2026-12-18T09:15:13.268Z",
+ "briefing": "Sentiment delle ultime 6 ore (modello FinBERT) – ETH: positivo (+0.64).",
  "signals": [
   {
    "sym": "LTCUSDT",
@@ -13,7 +13,7 @@
    "dir": "LONG",
    "action": "ATTIVO",
    "since": 1797551999999,
-   "price": 40.69,
+   "price": 40.32,
    "entry": 41.07,
    "sl": 39.787416415079775,
    "tp": 43.63516716984045,
@@ -24,9 +24,9 @@
    },
    "bt": {
     "wrTest": 0.513,
-    "t": 1.25,
+    "t": 1.09,
     "n": 39,
-    "sharpeTest": 2.74
+    "sharpeTest": 2.41
    },
    "stage": "osservazione",
    "proof": {
@@ -42,7 +42,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1797551999999,
-   "price": 432.2,
+   "price": 430.1,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -52,10 +52,10 @@
     "heads": []
    },
    "bt": {
-    "wrTest": 0.647,
-    "t": 1.59,
-    "n": 17,
-    "sharpeTest": 3.41
+    "wrTest": 0.688,
+    "t": 1.91,
+    "n": 16,
+    "sharpeTest": 3.8
    },
    "stage": "osservazione",
    "proof": {
@@ -71,22 +71,22 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1797519599999,
-   "price": 1431.73,
+   "price": 1427.5,
    "entry": null,
    "sl": null,
    "tp": null,
    "size": null,
    "news": {
-    "score": 1,
+    "score": 0,
     "heads": [
-     "Crypto firms make case for flexibility in Ethereum’s quantum upgrade"
+     "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum"
     ]
    },
    "bt": {
-    "wrTest": 0.6,
-    "t": 1.8,
-    "n": 20,
-    "sharpeTest": 4.39
+    "wrTest": 0.571,
+    "t": 1.53,
+    "n": 21,
+    "sharpeTest": 3.81
    },
    "stage": "osservazione",
    "proof": {
@@ -95,9 +95,9 @@
    },
    "key": "ETHUSDT-1h-rsi-35-70-3-4.5",
    "llm": {
-    "score": 0.35,
+    "score": 0.64,
     "risk": "low",
-    "note": "sentiment +0.35 su 1 titoli"
+    "note": "sentiment +0.64 su 1 titoli"
    }
   },
   {
@@ -107,7 +107,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1794700799999,
-   "price": 5.912,
+   "price": 5.838,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -118,9 +118,9 @@
    },
    "bt": {
     "wrTest": 0.48,
-    "t": 2.1,
+    "t": 2.03,
     "n": 25,
-    "sharpeTest": 1.54
+    "sharpeTest": 1.42
    },
    "stage": "osservazione",
    "proof": {
@@ -136,7 +136,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 55.75,
+   "price": 54.86,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -165,7 +165,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 0.04596,
+   "price": 0.04547,
    "entry": null,
    "sl": null,
    "tp": null,
