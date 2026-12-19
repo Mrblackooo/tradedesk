@@ -1,10 +1,10 @@
 {
- "updated": 1797685476583,
+ "updated": 1797701552874,
  "riskPct": 0.5,
  "blackout": null,
  "minPaper": 10,
  "scannedAt": "2026-12-19T08:57:03.814Z",
- "briefing": "Sentiment delle ultime 6 ore (modello FinBERT) – ETH: neutro (+0.02).",
+ "briefing": "Sentiment delle ultime 6 ore (modello FinBERT) – ETH: neutro (+0.09).",
  "signals": [
   {
    "sym": "LTCUSDT",
@@ -13,7 +13,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1797670799999,
-   "price": 43.23,
+   "price": 42.88,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -42,7 +42,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1797551999999,
-   "price": 455.5,
+   "price": 449.6,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -71,7 +71,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1797519599999,
-   "price": 1562.85,
+   "price": 1536.22,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -79,7 +79,7 @@
    "news": {
     "score": 1,
     "heads": [
-     "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313M in BTC, ETH shorts"
+     "Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts"
     ]
    },
    "bt": {
@@ -95,9 +95,9 @@
    },
    "key": "ETHUSDT-1h-rsi-35-70-3-4.5",
    "llm": {
-    "score": 0.02,
+    "score": 0.09,
     "risk": "low",
-    "note": "sentiment +0.02 su 1 titoli"
+    "note": "sentiment +0.09 su 1 titoli"
    }
   },
   {
@@ -107,7 +107,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1794700799999,
-   "price": 6.157,
+   "price": 6.062,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -136,7 +136,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 60.34,
+   "price": 59.28,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -165,7 +165,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 0.05013,
+   "price": 0.0495,
    "entry": null,
    "sl": null,
    "tp": null,
