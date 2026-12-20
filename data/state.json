@@ -1,40 +1,11 @@
 {
- "updated": 1797754656757,
+ "updated": 1797777447028,
  "riskPct": 0.5,
  "blackout": null,
  "minPaper": 10,
- "scannedAt": "2026-12-19T08:57:03.814Z",
- "briefing": null,
+ "scannedAt": "2026-12-20T09:05:08.604Z",
+ "briefing": "Sentiment delle ultime 6 ore (modello FinBERT) – ETH: neutro (+0.27).",
  "signals": [
-  {
-   "sym": "LTCUSDT",
-   "tf": "1h",
-   "strat": "Incrocio SMA 20/50 SL2/TP4 ATR",
-   "dir": "FLAT",
-   "action": "FLAT (SL/TP colpito)",
-   "since": 1797670799999,
-   "price": 42.67,
-   "entry": null,
-   "sl": null,
-   "tp": null,
-   "size": null,
-   "news": {
-    "score": 0,
-    "heads": []
-   },
-   "bt": {
-    "wrTest": 0.538,
-    "t": 1.52,
-    "n": 39,
-    "sharpeTest": 3.44
-   },
-   "stage": "osservazione",
-   "proof": {
-    "n": 3,
-    "avgR": -0.08
-   },
-   "key": "LTCUSDT-1h-sma-20-50-2-4"
-  },
   {
    "sym": "BNBUSDT",
    "tf": "1h",
@@ -42,7 +13,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1797551999999,
-   "price": 451.5,
+   "price": 449.3,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -53,9 +24,9 @@
    },
    "bt": {
     "wrTest": 0.688,
-    "t": 1.91,
+    "t": 1.86,
     "n": 16,
-    "sharpeTest": 3.8
+    "sharpeTest": 3.75
    },
    "stage": "osservazione",
    "proof": {
@@ -65,13 +36,13 @@
    "key": "BNBUSDT-1h-rsi-35-70-1.5-2"
   },
   {
-   "sym": "ETHUSDT",
+   "sym": "LTCUSDT",
    "tf": "1h",
-   "strat": "RSI 35/70 SL3/TP4.5 ATR",
+   "strat": "Incrocio SMA 20/50 SL2/TP4 ATR",
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
-   "since": 1797519599999,
-   "price": 1550.87,
+   "since": 1797670799999,
+   "price": 43.59,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -81,17 +52,53 @@
     "heads": []
    },
    "bt": {
-    "wrTest": 0.571,
-    "t": 1.51,
-    "n": 21,
-    "sharpeTest": 3.78
+    "wrTest": 0.553,
+    "t": 1.55,
+    "n": 38,
+    "sharpeTest": 3.56
+   },
+   "stage": "osservazione",
+   "proof": {
+    "n": 3,
+    "avgR": -0.08
+   },
+   "key": "LTCUSDT-1h-sma-20-50-2-4"
+  },
+  {
+   "sym": "ETHUSDT",
+   "tf": "1h",
+   "strat": "RSI 35/70 SL3/TP4.5 ATR",
+   "dir": "FLAT",
+   "action": "FLAT (SL/TP colpito)",
+   "since": 1797519599999,
+   "price": 1529.48,
+   "entry": null,
+   "sl": null,
+   "tp": null,
+   "size": null,
+   "news": {
+    "score": 0,
+    "heads": [
+     "Ethereum wallets should be quantum-safe without moving funds in 2027"
+    ]
+   },
+   "bt": {
+    "wrTest": 0.55,
+    "t": 1.44,
+    "n": 20,
+    "sharpeTest": 3.62
    },
    "stage": "osservazione",
    "proof": {
     "n": 1,
     "avgR": -1.05
    },
-   "key": "ETHUSDT-1h-rsi-35-70-3-4.5"
+   "key": "ETHUSDT-1h-rsi-35-70-3-4.5",
+   "llm": {
+    "score": 0.27,
+    "risk": "low",
+    "note": "sentiment +0.27 su 1 titoli"
+   }
   },
   {
    "sym": "AVAXUSDT",
@@ -100,7 +107,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1794700799999,
-   "price": 6.032,
+   "price": 6.002,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -129,7 +136,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 59.72,
+   "price": 60.14,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -158,7 +165,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 0.04993,
+   "price": 0.04971,
    "entry": null,
    "sl": null,
    "tp": null,
