@@ -1,10 +1,10 @@
 {
- "updated": 1797872835324,
+ "updated": 1797895875275,
  "riskPct": 0.5,
  "blackout": null,
  "minPaper": 10,
  "scannedAt": "2026-12-21T10:12:42.462Z",
- "briefing": "Sentiment delle ultime 6 ore (modello FinBERT) – ETH: neutro (-0.47).",
+ "briefing": "Sentiment delle ultime 6 ore (modello FinBERT) – ETH: positivo (+0.77); SOL: neutro (+0.43).",
  "signals": [
   {
    "sym": "LTCUSDT",
@@ -13,7 +13,7 @@
    "dir": "SHORT",
    "action": "ATTIVO",
    "since": 1797847199999,
-   "price": 41.56,
+   "price": 41.58,
    "entry": 41.68,
    "sl": 42.63505046355667,
    "tp": 39.769899072886666,
@@ -42,7 +42,7 @@
    "dir": "LONG",
    "action": "ATTIVO",
    "since": 1797857999999,
-   "price": 440.7,
+   "price": 440.2,
    "entry": 439,
    "sl": 433.97527456017417,
    "tp": 445.6996339197678,
@@ -71,7 +71,7 @@
    "dir": "LONG",
    "action": "ATTIVO",
    "since": 1797821999999,
-   "price": 1484.36,
+   "price": 1479.26,
    "entry": 1498.39,
    "sl": 1446.761170459204,
    "tp": 1575.8332443111942,
@@ -79,8 +79,7 @@
    "news": {
     "score": 0,
     "heads": [
-     "Tom Lee says Bitmine is done buying ether after amassing 5% of its supply",
-     "Ethereum plans to suspend security penalty over quantum attack concerns"
+     "Bitmine reaches 5% of Ether supply despite $11B in paper losses"
     ]
    },
    "bt": {
@@ -96,9 +95,9 @@
    },
    "key": "ETHUSDT-1h-rsi-35-70-3-4.5",
    "llm": {
-    "score": -0.47,
+    "score": 0.77,
     "risk": "low",
-    "note": "sentiment -0.47 su 2 titoli"
+    "note": "sentiment +0.77 su 1 titoli"
    }
   },
   {
@@ -108,7 +107,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1794700799999,
-   "price": 5.768,
+   "price": 5.726,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -137,14 +136,16 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 57.62,
+   "price": 57.81,
    "entry": null,
    "sl": null,
    "tp": null,
    "size": null,
    "news": {
     "score": 0,
-    "heads": []
+    "heads": [
+     "BlackRock, VanEck funds rank highest in Solana token risk assessment"
+    ]
    },
    "bt": {
     "wrTest": 0.524,
@@ -157,7 +158,12 @@
     "n": 0,
     "avgR": null
    },
-   "key": "SOLUSDT-1d-sma-20-30-2-3"
+   "key": "SOLUSDT-1d-sma-20-30-2-3",
+   "llm": {
+    "score": 0.43,
+    "risk": "low",
+    "note": "sentiment +0.43 su 1 titoli"
+   }
   },
   {
    "sym": "DOGEUSDT",
@@ -166,7 +172,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 0.0479,
+   "price": 0.04759,
    "entry": null,
    "sl": null,
    "tp": null,
