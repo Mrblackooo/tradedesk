@@ -1,10 +1,10 @@
 {
- "updated": 1797815974419,
+ "updated": 1797837743074,
  "riskPct": 0.5,
  "blackout": null,
  "minPaper": 10,
  "scannedAt": "2026-12-20T09:05:08.604Z",
- "briefing": null,
+ "briefing": "Sentiment delle ultime 6 ore (modello FinBERT) – DOGE: neutro (-0.21).",
  "signals": [
   {
    "sym": "BNBUSDT",
@@ -13,7 +13,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1797551999999,
-   "price": 447.2,
+   "price": 447.8,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -42,7 +42,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1797670799999,
-   "price": 43.04,
+   "price": 42.57,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -68,14 +68,14 @@
    "sym": "ETHUSDT",
    "tf": "1h",
    "strat": "RSI 35/70 SL3/TP4.5 ATR",
-   "dir": "FLAT",
-   "action": "FLAT (SL/TP colpito)",
-   "since": 1797519599999,
-   "price": 1518.46,
-   "entry": null,
-   "sl": null,
-   "tp": null,
-   "size": null,
+   "dir": "LONG",
+   "action": "ATTIVO",
+   "since": 1797821999999,
+   "price": 1521.31,
+   "entry": 1498.39,
+   "sl": 1446.761170459204,
+   "tp": 1575.8332443111942,
+   "size": 14.5,
    "news": {
     "score": 0,
     "heads": []
@@ -100,7 +100,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1794700799999,
-   "price": 5.911,
+   "price": 5.949,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -129,7 +129,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 58.83,
+   "price": 59.26,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -158,14 +158,16 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 0.04812,
+   "price": 0.04868,
    "entry": null,
    "sl": null,
    "tp": null,
    "size": null,
    "news": {
     "score": 0,
-    "heads": []
+    "heads": [
+     "Dogecoin bridge loses $5 million after attacker mints 2 septillion fake DOGE"
+    ]
    },
    "bt": {
     "wrTest": 0.7,
@@ -178,7 +180,12 @@
     "n": 0,
     "avgR": null
    },
-   "key": "DOGEUSDT-1d-sma-5-80-1-2"
+   "key": "DOGEUSDT-1d-sma-5-80-1-2",
+   "llm": {
+    "score": -0.21,
+    "risk": "low",
+    "note": "sentiment -0.21 su 1 titoli"
+   }
   }
  ],
  "paper": {
