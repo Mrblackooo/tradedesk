@@ -1,10 +1,10 @@
 {
- "updated": 1797938639554,
+ "updated": 1797963085205,
  "riskPct": 0.5,
  "blackout": null,
  "minPaper": 10,
  "scannedAt": "2026-12-22T09:54:28.855Z",
- "briefing": "Sentiment delle ultime 6 ore (modello FinBERT) – ETH: positivo (+0.91).",
+ "briefing": null,
  "signals": [
   {
    "sym": "LTCUSDT",
@@ -13,7 +13,7 @@
    "dir": "SHORT",
    "action": "ATTIVO",
    "since": 1797847199999,
-   "price": 42.25,
+   "price": 41.24,
    "entry": 41.68,
    "sl": 42.63505046355667,
    "tp": 39.769899072886666,
@@ -42,7 +42,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1797908399999,
-   "price": 444.7,
+   "price": 440.6,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -71,17 +71,14 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1797926399999,
-   "price": 1475.68,
+   "price": 1461.74,
    "entry": null,
    "sl": null,
    "tp": null,
    "size": null,
    "news": {
     "score": 0,
-    "heads": [
-     "Early Ethereum buyer turns $31,600 into $155 million, moves ETH after six years",
-     "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume"
-    ]
+    "heads": []
    },
    "bt": {
     "wrTest": 0.55,
@@ -94,12 +91,7 @@
     "n": 1,
     "avgR": -1.05
    },
-   "key": "ETHUSDT-1h-rsi-35-70-3-4.5",
-   "llm": {
-    "score": 0.91,
-    "risk": "low",
-    "note": "sentiment +0.91 su 2 titoli"
-   }
+   "key": "ETHUSDT-1h-rsi-35-70-3-4.5"
   },
   {
    "sym": "AVAXUSDT",
@@ -108,7 +100,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1794700799999,
-   "price": 5.707,
+   "price": 5.544,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -137,7 +129,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 57.74,
+   "price": 56.97,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -166,7 +158,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 0.04797,
+   "price": 0.04746,
    "entry": null,
    "sl": null,
    "tp": null,
