@@ -1,10 +1,10 @@
 {
- "updated": 1797895875275,
+ "updated": 1797912357986,
  "riskPct": 0.5,
  "blackout": null,
  "minPaper": 10,
  "scannedAt": "2026-12-21T10:12:42.462Z",
- "briefing": "Sentiment delle ultime 6 ore (modello FinBERT) – ETH: positivo (+0.77); SOL: neutro (+0.43).",
+ "briefing": null,
  "signals": [
   {
    "sym": "LTCUSDT",
@@ -13,7 +13,7 @@
    "dir": "SHORT",
    "action": "ATTIVO",
    "since": 1797847199999,
-   "price": 41.58,
+   "price": 41.87,
    "entry": 41.68,
    "sl": 42.63505046355667,
    "tp": 39.769899072886666,
@@ -39,14 +39,14 @@
    "sym": "BNBUSDT",
    "tf": "1h",
    "strat": "RSI 35/70 SL1.5/TP2 ATR",
-   "dir": "LONG",
-   "action": "ATTIVO",
-   "since": 1797857999999,
-   "price": 440.2,
-   "entry": 439,
-   "sl": 433.97527456017417,
-   "tp": 445.6996339197678,
-   "size": 43.7,
+   "dir": "FLAT",
+   "action": "FLAT (SL/TP colpito)",
+   "since": 1797908399999,
+   "price": 446.4,
+   "entry": null,
+   "sl": null,
+   "tp": null,
+   "size": null,
    "news": {
     "score": 0,
     "heads": []
@@ -71,16 +71,14 @@
    "dir": "LONG",
    "action": "ATTIVO",
    "since": 1797821999999,
-   "price": 1479.26,
+   "price": 1505.15,
    "entry": 1498.39,
    "sl": 1446.761170459204,
    "tp": 1575.8332443111942,
    "size": 14.5,
    "news": {
     "score": 0,
-    "heads": [
-     "Bitmine reaches 5% of Ether supply despite $11B in paper losses"
-    ]
+    "heads": []
    },
    "bt": {
     "wrTest": 0.55,
@@ -93,12 +91,7 @@
     "n": 1,
     "avgR": -1.05
    },
-   "key": "ETHUSDT-1h-rsi-35-70-3-4.5",
-   "llm": {
-    "score": 0.77,
-    "risk": "low",
-    "note": "sentiment +0.77 su 1 titoli"
-   }
+   "key": "ETHUSDT-1h-rsi-35-70-3-4.5"
   },
   {
    "sym": "AVAXUSDT",
@@ -107,7 +100,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1794700799999,
-   "price": 5.726,
+   "price": 5.751,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -136,16 +129,14 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 57.81,
+   "price": 58.06,
    "entry": null,
    "sl": null,
    "tp": null,
    "size": null,
    "news": {
     "score": 0,
-    "heads": [
-     "BlackRock, VanEck funds rank highest in Solana token risk assessment"
-    ]
+    "heads": []
    },
    "bt": {
     "wrTest": 0.524,
@@ -158,12 +149,7 @@
     "n": 0,
     "avgR": null
    },
-   "key": "SOLUSDT-1d-sma-20-30-2-3",
-   "llm": {
-    "score": 0.43,
-    "risk": "low",
-    "note": "sentiment +0.43 su 1 titoli"
-   }
+   "key": "SOLUSDT-1d-sma-20-30-2-3"
   },
   {
    "sym": "DOGEUSDT",
@@ -172,7 +158,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 0.04759,
+   "price": 0.0481,
    "entry": null,
    "sl": null,
    "tp": null,
