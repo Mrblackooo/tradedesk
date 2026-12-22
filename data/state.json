@@ -1,10 +1,10 @@
 {
- "updated": 1797912357986,
+ "updated": 1797938639554,
  "riskPct": 0.5,
  "blackout": null,
  "minPaper": 10,
- "scannedAt": "2026-12-21T10:12:42.462Z",
- "briefing": null,
+ "scannedAt": "2026-12-22T09:54:28.855Z",
+ "briefing": "Sentiment delle ultime 6 ore (modello FinBERT) – ETH: positivo (+0.91).",
  "signals": [
   {
    "sym": "LTCUSDT",
@@ -13,7 +13,7 @@
    "dir": "SHORT",
    "action": "ATTIVO",
    "since": 1797847199999,
-   "price": 41.87,
+   "price": 42.25,
    "entry": 41.68,
    "sl": 42.63505046355667,
    "tp": 39.769899072886666,
@@ -23,10 +23,10 @@
     "heads": []
    },
    "bt": {
-    "wrTest": 0.553,
-    "t": 1.35,
+    "wrTest": 0.526,
+    "t": 1.33,
     "n": 38,
-    "sharpeTest": 3.06
+    "sharpeTest": 2.99
    },
    "stage": "osservazione",
    "proof": {
@@ -42,7 +42,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1797908399999,
-   "price": 446.4,
+   "price": 444.7,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -52,10 +52,10 @@
     "heads": []
    },
    "bt": {
-    "wrTest": 0.733,
-    "t": 2.16,
-    "n": 15,
-    "sharpeTest": 4.15
+    "wrTest": 0.75,
+    "t": 2.42,
+    "n": 16,
+    "sharpeTest": 4.56
    },
    "stage": "osservazione",
    "proof": {
@@ -68,30 +68,38 @@
    "sym": "ETHUSDT",
    "tf": "1h",
    "strat": "RSI 35/70 SL3/TP4.5 ATR",
-   "dir": "LONG",
-   "action": "ATTIVO",
-   "since": 1797821999999,
-   "price": 1505.15,
-   "entry": 1498.39,
-   "sl": 1446.761170459204,
-   "tp": 1575.8332443111942,
-   "size": 14.5,
+   "dir": "FLAT",
+   "action": "FLAT (SL/TP colpito)",
+   "since": 1797926399999,
+   "price": 1475.68,
+   "entry": null,
+   "sl": null,
+   "tp": null,
+   "size": null,
    "news": {
     "score": 0,
-    "heads": []
+    "heads": [
+     "Early Ethereum buyer turns $31,600 into $155 million, moves ETH after six years",
+     "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume"
+    ]
    },
    "bt": {
     "wrTest": 0.55,
-    "t": 1.53,
+    "t": 1.28,
     "n": 20,
-    "sharpeTest": 3.76
+    "sharpeTest": 3.2
    },
    "stage": "osservazione",
    "proof": {
     "n": 1,
     "avgR": -1.05
    },
-   "key": "ETHUSDT-1h-rsi-35-70-3-4.5"
+   "key": "ETHUSDT-1h-rsi-35-70-3-4.5",
+   "llm": {
+    "score": 0.91,
+    "risk": "low",
+    "note": "sentiment +0.91 su 2 titoli"
+   }
   },
   {
    "sym": "AVAXUSDT",
@@ -100,7 +108,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1794700799999,
-   "price": 5.751,
+   "price": 5.707,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -129,7 +137,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 58.06,
+   "price": 57.74,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -158,7 +166,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 0.0481,
+   "price": 0.04797,
    "entry": null,
    "sl": null,
    "tp": null,
