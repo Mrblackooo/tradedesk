@@ -1,10 +1,10 @@
 {
- "updated": 1798021794657,
+ "updated": 1798047035442,
  "riskPct": 0.5,
  "blackout": null,
  "minPaper": 10,
  "scannedAt": "2026-12-23T09:39:49.609Z",
- "briefing": "Sentiment delle ultime 6 ore (modello FinBERT) – ETH: neutro (+0.37).",
+ "briefing": "Sentiment delle ultime 6 ore (modello FinBERT) – ETH: neutro (+0.13).",
  "signals": [
   {
    "sym": "ETHUSDT",
@@ -13,15 +13,15 @@
    "dir": "SHORT",
    "action": "ATTIVO",
    "since": 1797976799999,
-   "price": 1519.1,
+   "price": 1508.91,
    "entry": 1550.32,
    "sl": 1608.2739513753913,
    "tp": 1463.389072936913,
    "size": 13.4,
    "news": {
-    "score": 0,
+    "score": 1,
     "heads": [
-     "Ethereum's plan to survive quantum computers favors its biggest ETH stakers"
+     "Ethereum devs back PQ Orbit for post-quantum consensus upgrade"
     ]
    },
    "bt": {
@@ -37,9 +37,9 @@
    },
    "key": "ETHUSDT-1h-rsi-35-70-3-4.5",
    "llm": {
-    "score": 0.37,
+    "score": 0.13,
     "risk": "low",
-    "note": "sentiment +0.37 su 1 titoli"
+    "note": "sentiment +0.13 su 1 titoli"
    }
   },
   {
@@ -49,7 +49,7 @@
    "dir": "LONG",
    "action": "ATTIVO",
    "since": 1797987599999,
-   "price": 41.94,
+   "price": 42.2,
    "entry": 42.07,
    "sl": 40.83101396803179,
    "tp": 44.54797206393642,
@@ -78,7 +78,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1797980399999,
-   "price": 450.7,
+   "price": 450.1,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -107,7 +107,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1794700799999,
-   "price": 5.71,
+   "price": 5.696,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -136,7 +136,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 59.17,
+   "price": 58.8,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -165,7 +165,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 0.04975,
+   "price": 0.0487,
    "entry": null,
    "sl": null,
    "tp": null,
