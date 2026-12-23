@@ -1,10 +1,10 @@
 {
- "updated": 1798047035442,
+ "updated": 1798063600051,
  "riskPct": 0.5,
  "blackout": null,
  "minPaper": 10,
  "scannedAt": "2026-12-23T09:39:49.609Z",
- "briefing": "Sentiment delle ultime 6 ore (modello FinBERT) – ETH: neutro (+0.13).",
+ "briefing": null,
  "signals": [
   {
    "sym": "ETHUSDT",
@@ -13,16 +13,14 @@
    "dir": "SHORT",
    "action": "ATTIVO",
    "since": 1797976799999,
-   "price": 1508.91,
+   "price": 1530.42,
    "entry": 1550.32,
    "sl": 1608.2739513753913,
    "tp": 1463.389072936913,
    "size": 13.4,
    "news": {
-    "score": 1,
-    "heads": [
-     "Ethereum devs back PQ Orbit for post-quantum consensus upgrade"
-    ]
+    "score": 0,
+    "heads": []
    },
    "bt": {
     "wrTest": 0.571,
@@ -35,25 +33,20 @@
     "n": 1,
     "avgR": -1.05
    },
-   "key": "ETHUSDT-1h-rsi-35-70-3-4.5",
-   "llm": {
-    "score": 0.13,
-    "risk": "low",
-    "note": "sentiment +0.13 su 1 titoli"
-   }
+   "key": "ETHUSDT-1h-rsi-35-70-3-4.5"
   },
   {
    "sym": "LTCUSDT",
    "tf": "1h",
    "strat": "Incrocio SMA 20/50 SL2/TP4 ATR",
-   "dir": "LONG",
+   "dir": "SHORT",
    "action": "ATTIVO",
-   "since": 1797987599999,
-   "price": 42.2,
-   "entry": 42.07,
-   "sl": 40.83101396803179,
-   "tp": 44.54797206393642,
-   "size": 17,
+   "since": 1798052399999,
+   "price": 42.13,
+   "entry": 42.74,
+   "sl": 43.76209094907244,
+   "tp": 40.69581810185514,
+   "size": 20.9,
    "news": {
     "score": 0,
     "heads": []
@@ -78,7 +71,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1797980399999,
-   "price": 450.1,
+   "price": 454.8,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -107,7 +100,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1794700799999,
-   "price": 5.696,
+   "price": 5.809,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -136,7 +129,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 58.8,
+   "price": 59.11,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -165,7 +158,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 0.0487,
+   "price": 0.04972,
    "entry": null,
    "sl": null,
    "tp": null,
