@@ -1,10 +1,10 @@
 {
- "updated": 1798246906541,
+ "updated": 1798268893408,
  "riskPct": 0.5,
  "blackout": null,
  "minPaper": 10,
  "scannedAt": "2026-12-25T09:58:17.097Z",
- "briefing": "Sentiment delle ultime 6 ore (modello FinBERT) – ETH: neutro (+0.19).",
+ "briefing": null,
  "signals": [
   {
    "sym": "ETHUSDT",
@@ -13,16 +13,14 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1798196399999,
-   "price": 1587.24,
+   "price": 1558.47,
    "entry": null,
    "sl": null,
    "tp": null,
    "size": null,
    "news": {
     "score": 0,
-    "heads": [
-     "Lido operator Launchnodes to exit Ethereum validators following security breach"
-    ]
+    "heads": []
    },
    "bt": {
     "wrTest": 0.524,
@@ -35,12 +33,7 @@
     "n": 2,
     "avgR": -1.04
    },
-   "key": "ETHUSDT-1h-rsi-35-70-3-4.5",
-   "llm": {
-    "score": 0.19,
-    "risk": "low",
-    "note": "sentiment +0.19 su 1 titoli"
-   }
+   "key": "ETHUSDT-1h-rsi-35-70-3-4.5"
   },
   {
    "sym": "BNBUSDT",
@@ -49,7 +42,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1797980399999,
-   "price": 467.3,
+   "price": 462.9,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -78,7 +71,7 @@
    "dir": "SHORT",
    "action": "ATTIVO",
    "since": 1798235999999,
-   "price": 42.17,
+   "price": 41.62,
    "entry": 42,
    "sl": 42.77718645337871,
    "tp": 40.44562709324258,
@@ -107,7 +100,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1794700799999,
-   "price": 5.92,
+   "price": 5.772,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -136,7 +129,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 61.21,
+   "price": 59.77,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -165,7 +158,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 0.05017,
+   "price": 0.04914,
    "entry": null,
    "sl": null,
    "tp": null,
