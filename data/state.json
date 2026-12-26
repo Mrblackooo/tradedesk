@@ -1,39 +1,39 @@
 {
- "updated": 1798268893408,
+ "updated": 1798294504745,
  "riskPct": 0.5,
  "blackout": null,
  "minPaper": 10,
- "scannedAt": "2026-12-25T09:58:17.097Z",
+ "scannedAt": "2026-12-26T09:30:48.877Z",
  "briefing": null,
  "signals": [
   {
-   "sym": "ETHUSDT",
+   "sym": "LTCUSDT",
    "tf": "1h",
-   "strat": "RSI 35/70 SL3/TP4.5 ATR",
-   "dir": "FLAT",
-   "action": "FLAT (SL/TP colpito)",
-   "since": 1798196399999,
-   "price": 1558.47,
-   "entry": null,
-   "sl": null,
-   "tp": null,
-   "size": null,
+   "strat": "Incrocio SMA 20/50 SL2/TP4 ATR",
+   "dir": "SHORT",
+   "action": "ATTIVO",
+   "since": 1798235999999,
+   "price": 42.12,
+   "entry": 42,
+   "sl": 42.77718645337871,
+   "tp": 40.44562709324258,
+   "size": 27,
    "news": {
     "score": 0,
     "heads": []
    },
    "bt": {
-    "wrTest": 0.524,
-    "t": 1.07,
-    "n": 21,
-    "sharpeTest": 2.64
+    "wrTest": 0.537,
+    "t": 1.14,
+    "n": 41,
+    "sharpeTest": 2.5
    },
    "stage": "osservazione",
    "proof": {
-    "n": 2,
-    "avgR": -1.04
+    "n": 3,
+    "avgR": -0.08
    },
-   "key": "ETHUSDT-1h-rsi-35-70-3-4.5"
+   "key": "LTCUSDT-1h-sma-20-50-2-4"
   },
   {
    "sym": "BNBUSDT",
@@ -42,7 +42,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1797980399999,
-   "price": 462.9,
+   "price": 466.6,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -65,42 +65,13 @@
    "key": "BNBUSDT-1h-rsi-35-70-1.5-2"
   },
   {
-   "sym": "LTCUSDT",
-   "tf": "1h",
-   "strat": "Incrocio SMA 20/50 SL2/TP4 ATR",
-   "dir": "SHORT",
-   "action": "ATTIVO",
-   "since": 1798235999999,
-   "price": 41.62,
-   "entry": 42,
-   "sl": 42.77718645337871,
-   "tp": 40.44562709324258,
-   "size": 27,
-   "news": {
-    "score": 0,
-    "heads": []
-   },
-   "bt": {
-    "wrTest": 0.561,
-    "t": 1.31,
-    "n": 41,
-    "sharpeTest": 2.89
-   },
-   "stage": "osservazione",
-   "proof": {
-    "n": 3,
-    "avgR": -0.08
-   },
-   "key": "LTCUSDT-1h-sma-20-50-2-4"
-  },
-  {
    "sym": "AVAXUSDT",
    "tf": "1d",
    "strat": "Incrocio SMA 5/50 SL2/TP3 ATR",
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1794700799999,
-   "price": 5.772,
+   "price": 5.717,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -129,7 +100,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 59.77,
+   "price": 60.2,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -152,13 +123,42 @@
    "key": "SOLUSDT-1d-sma-20-30-2-3"
   },
   {
+   "sym": "ETHUSDT",
+   "tf": "1h",
+   "strat": "RSI 35/70 SL3/TP4.5 ATR",
+   "dir": "FLAT",
+   "action": "FLAT (SL/TP colpito)",
+   "since": 1798196399999,
+   "price": 1576.71,
+   "entry": null,
+   "sl": null,
+   "tp": null,
+   "size": null,
+   "news": {
+    "score": 0,
+    "heads": []
+   },
+   "bt": {
+    "wrTest": 0.55,
+    "t": 1.08,
+    "n": 20,
+    "sharpeTest": 2.68
+   },
+   "stage": "osservazione",
+   "proof": {
+    "n": 2,
+    "avgR": -1.04
+   },
+   "key": "ETHUSDT-1h-rsi-35-70-3-4.5"
+  },
+  {
    "sym": "DOGEUSDT",
    "tf": "1d",
    "strat": "Incrocio SMA 5/80 SL1/TP2 ATR",
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 0.04914,
+   "price": 0.04932,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -169,9 +169,9 @@
    },
    "bt": {
     "wrTest": 0.7,
-    "t": 2.38,
+    "t": 2.29,
     "n": 20,
-    "sharpeTest": 1.84
+    "sharpeTest": 1.77
    },
    "stage": "osservazione",
    "proof": {
