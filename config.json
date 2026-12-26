@@ -26,23 +26,23 @@
  },
  "watch": [
   {
-   "sym": "ETHUSDT",
+   "sym": "LTCUSDT",
    "tf": "1h",
-   "st": "rsi",
-   "a": 35,
-   "b": 70,
-   "ks": 3,
-   "kt": 4.5,
+   "st": "sma",
+   "a": 20,
+   "b": 50,
+   "ks": 2,
+   "kt": 4,
    "lo": false,
    "active": true,
-   "adopted": "2026-12-14T18:41:51.802Z",
+   "adopted": "2026-11-18T11:16:36.291Z",
    "bt": {
-    "wrTest": 0.524,
-    "t": 1.07,
-    "n": 21,
-    "sharpeTest": 2.64
+    "wrTest": 0.537,
+    "t": 1.14,
+    "n": 41,
+    "sharpeTest": 2.5
    },
-   "tested": "2026-12-25T09:58:17.095Z"
+   "tested": "2026-12-26T09:30:48.876Z"
   },
   {
    "sym": "BNBUSDT",
@@ -61,26 +61,7 @@
     "n": 17,
     "sharpeTest": 3.82
    },
-   "tested": "2026-12-25T09:58:17.097Z"
-  },
-  {
-   "sym": "LTCUSDT",
-   "tf": "1h",
-   "st": "sma",
-   "a": 20,
-   "b": 50,
-   "ks": 2,
-   "kt": 4,
-   "lo": false,
-   "active": true,
-   "adopted": "2026-11-18T11:16:36.291Z",
-   "bt": {
-    "wrTest": 0.561,
-    "t": 1.31,
-    "n": 41,
-    "sharpeTest": 2.89
-   },
-   "tested": "2026-12-25T09:58:17.097Z"
+   "tested": "2026-12-26T09:30:48.877Z"
   },
   {
    "sym": "AVAXUSDT",
@@ -99,7 +80,7 @@
     "n": 24,
     "sharpeTest": 1.26
    },
-   "tested": "2026-12-25T09:58:17.097Z"
+   "tested": "2026-12-26T09:30:48.877Z"
   },
   {
    "sym": "SOLUSDT",
@@ -118,7 +99,26 @@
     "n": 21,
     "sharpeTest": 1.35
    },
-   "tested": "2026-12-25T09:58:17.097Z"
+   "tested": "2026-12-26T09:30:48.877Z"
+  },
+  {
+   "sym": "ETHUSDT",
+   "tf": "1h",
+   "st": "rsi",
+   "a": 35,
+   "b": 70,
+   "ks": 3,
+   "kt": 4.5,
+   "lo": false,
+   "active": true,
+   "adopted": "2026-12-14T18:41:51.802Z",
+   "bt": {
+    "wrTest": 0.55,
+    "t": 1.08,
+    "n": 20,
+    "sharpeTest": 2.68
+   },
+   "tested": "2026-12-26T09:30:48.877Z"
   },
   {
    "sym": "DOGEUSDT",
@@ -133,12 +133,12 @@
    "adopted": "2026-11-09T11:00:40.672Z",
    "bt": {
     "wrTest": 0.7,
-    "t": 2.38,
+    "t": 2.29,
     "n": 20,
-    "sharpeTest": 1.84
+    "sharpeTest": 1.77
    },
-   "tested": "2026-12-25T09:58:17.097Z"
+   "tested": "2026-12-26T09:30:48.877Z"
   }
  ],
- "scannedAt": "2026-12-25T09:58:17.097Z"
+ "scannedAt": "2026-12-26T09:30:48.877Z"
 }
