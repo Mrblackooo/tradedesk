@@ -37,12 +37,12 @@
    "active": true,
    "adopted": "2026-11-18T11:16:36.291Z",
    "bt": {
-    "wrTest": 0.537,
-    "t": 1.14,
+    "wrTest": 0.512,
+    "t": 1.04,
     "n": 41,
-    "sharpeTest": 2.5
+    "sharpeTest": 2.33
    },
-   "tested": "2026-12-26T09:30:48.876Z"
+   "tested": "2026-12-27T09:54:31.054Z"
   },
   {
    "sym": "BNBUSDT",
@@ -61,7 +61,7 @@
     "n": 17,
     "sharpeTest": 3.82
    },
-   "tested": "2026-12-26T09:30:48.877Z"
+   "tested": "2026-12-27T09:54:31.056Z"
   },
   {
    "sym": "AVAXUSDT",
@@ -80,7 +80,26 @@
     "n": 24,
     "sharpeTest": 1.26
    },
-   "tested": "2026-12-26T09:30:48.877Z"
+   "tested": "2026-12-27T09:54:31.056Z"
+  },
+  {
+   "sym": "DOGEUSDT",
+   "tf": "1d",
+   "st": "sma",
+   "a": 5,
+   "b": 80,
+   "ks": 1,
+   "kt": 2,
+   "lo": false,
+   "active": true,
+   "adopted": "2026-11-09T11:00:40.672Z",
+   "bt": {
+    "wrTest": 0.684,
+    "t": 2.17,
+    "n": 19,
+    "sharpeTest": 1.7
+   },
+   "tested": "2026-12-27T09:54:31.056Z"
   },
   {
    "sym": "SOLUSDT",
@@ -99,7 +118,7 @@
     "n": 21,
     "sharpeTest": 1.35
    },
-   "tested": "2026-12-26T09:30:48.877Z"
+   "tested": "2026-12-27T09:54:31.056Z"
   },
   {
    "sym": "ETHUSDT",
@@ -113,32 +132,13 @@
    "active": true,
    "adopted": "2026-12-14T18:41:51.802Z",
    "bt": {
-    "wrTest": 0.55,
-    "t": 1.08,
-    "n": 20,
-    "sharpeTest": 2.68
+    "wrTest": 0.579,
+    "t": 1.22,
+    "n": 19,
+    "sharpeTest": 3.01
    },
-   "tested": "2026-12-26T09:30:48.877Z"
-  },
-  {
-   "sym": "DOGEUSDT",
-   "tf": "1d",
-   "st": "sma",
-   "a": 5,
-   "b": 80,
-   "ks": 1,
-   "kt": 2,
-   "lo": false,
-   "active": true,
-   "adopted": "2026-11-09T11:00:40.672Z",
-   "bt": {
-    "wrTest": 0.7,
-    "t": 2.29,
-    "n": 20,
-    "sharpeTest": 1.77
-   },
-   "tested": "2026-12-26T09:30:48.877Z"
+   "tested": "2026-12-27T09:54:31.056Z"
   }
  ],
- "scannedAt": "2026-12-26T09:30:48.877Z"
+ "scannedAt": "2026-12-27T09:54:31.056Z"
 }
