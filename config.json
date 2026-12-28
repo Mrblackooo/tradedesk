@@ -26,25 +26,6 @@
  },
  "watch": [
   {
-   "sym": "LTCUSDT",
-   "tf": "1h",
-   "st": "sma",
-   "a": 20,
-   "b": 50,
-   "ks": 2,
-   "kt": 4,
-   "lo": false,
-   "active": true,
-   "adopted": "2026-11-18T11:16:36.291Z",
-   "bt": {
-    "wrTest": 0.512,
-    "t": 1.04,
-    "n": 41,
-    "sharpeTest": 2.33
-   },
-   "tested": "2026-12-27T09:54:31.054Z"
-  },
-  {
    "sym": "BNBUSDT",
    "tf": "1h",
    "st": "rsi",
@@ -56,12 +37,31 @@
    "active": true,
    "adopted": "2026-11-06T10:29:35.980Z",
    "bt": {
-    "wrTest": 0.706,
-    "t": 1.91,
-    "n": 17,
-    "sharpeTest": 3.82
+    "wrTest": 0.667,
+    "t": 1.62,
+    "n": 18,
+    "sharpeTest": 3.38
    },
-   "tested": "2026-12-27T09:54:31.056Z"
+   "tested": "2026-12-28T10:57:19.217Z"
+  },
+  {
+   "sym": "ETHUSDT",
+   "tf": "1h",
+   "st": "rsi",
+   "a": 35,
+   "b": 70,
+   "ks": 3,
+   "kt": 4.5,
+   "lo": false,
+   "active": true,
+   "adopted": "2026-12-14T18:41:51.802Z",
+   "bt": {
+    "wrTest": 0.55,
+    "t": 1.11,
+    "n": 20,
+    "sharpeTest": 2.75
+   },
+   "tested": "2026-12-28T10:57:19.218Z"
   },
   {
    "sym": "AVAXUSDT",
@@ -80,7 +80,7 @@
     "n": 24,
     "sharpeTest": 1.26
    },
-   "tested": "2026-12-27T09:54:31.056Z"
+   "tested": "2026-12-28T10:57:19.218Z"
   },
   {
    "sym": "DOGEUSDT",
@@ -97,9 +97,9 @@
     "wrTest": 0.684,
     "t": 2.17,
     "n": 19,
-    "sharpeTest": 1.7
+    "sharpeTest": 1.69
    },
-   "tested": "2026-12-27T09:54:31.056Z"
+   "tested": "2026-12-28T10:57:19.218Z"
   },
   {
    "sym": "SOLUSDT",
@@ -118,27 +118,27 @@
     "n": 21,
     "sharpeTest": 1.35
    },
-   "tested": "2026-12-27T09:54:31.056Z"
+   "tested": "2026-12-28T10:57:19.218Z"
   },
   {
-   "sym": "ETHUSDT",
+   "sym": "DOTUSDT",
    "tf": "1h",
-   "st": "rsi",
-   "a": 35,
-   "b": 70,
-   "ks": 3,
-   "kt": 4.5,
+   "st": "sma",
+   "a": 5,
+   "b": 100,
+   "ks": 1,
+   "kt": 1.5,
    "lo": false,
    "active": true,
-   "adopted": "2026-12-14T18:41:51.802Z",
+   "adopted": "2026-12-28T10:57:19.218Z",
    "bt": {
-    "wrTest": 0.579,
-    "t": 1.22,
-    "n": 19,
-    "sharpeTest": 3.01
+    "wrTest": 0.633,
+    "t": 2.18,
+    "n": 30,
+    "sharpeTest": 4.49
    },
-   "tested": "2026-12-27T09:54:31.056Z"
+   "tested": "2026-12-28T10:57:19.218Z"
   }
  ],
- "scannedAt": "2026-12-27T09:54:31.056Z"
+ "scannedAt": "2026-12-28T10:57:19.218Z"
 }
