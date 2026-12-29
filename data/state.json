@@ -1,10 +1,10 @@
 {
- "updated": 1798549102748,
+ "updated": 1798576950510,
  "riskPct": 0.5,
  "blackout": null,
  "minPaper": 10,
  "scannedAt": "2026-12-29T10:32:18.203Z",
- "briefing": null,
+ "briefing": "Sentiment delle ultime 6 ore (modello FinBERT) – ETH: neutro (-0.35).",
  "signals": [
   {
    "sym": "ETHUSDT",
@@ -13,14 +13,16 @@
    "dir": "LONG",
    "action": "ATTIVO",
    "since": 1798426799999,
-   "price": 1549.81,
+   "price": 1534.75,
    "entry": 1559.19,
    "sl": 1518.8341477733074,
    "tp": 1619.723778340039,
    "size": 19.3,
    "news": {
     "score": 0,
-    "heads": []
+    "heads": [
+     "Ethereum to pause attester slashing amid AI security concerns"
+    ]
    },
    "bt": {
     "wrTest": 0.55,
@@ -33,7 +35,12 @@
     "n": 2,
     "avgR": -1.04
    },
-   "key": "ETHUSDT-1h-rsi-35-70-3-4.5"
+   "key": "ETHUSDT-1h-rsi-35-70-3-4.5",
+   "llm": {
+    "score": -0.35,
+    "risk": "low",
+    "note": "sentiment -0.35 su 1 titoli"
+   }
   },
   {
    "sym": "BNBUSDT",
@@ -42,7 +49,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1798441199999,
-   "price": 459.7,
+   "price": 457.6,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -71,7 +78,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1798275599999,
-   "price": 0.517,
+   "price": 0.515,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -100,7 +107,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1794700799999,
-   "price": 5.595,
+   "price": 5.504,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -129,7 +136,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 0.04641,
+   "price": 0.04605,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -158,7 +165,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 59.59,
+   "price": 58.99,
    "entry": null,
    "sl": null,
    "tp": null,
