@@ -1,10 +1,10 @@
 {
- "updated": 1798576950510,
+ "updated": 1798594825646,
  "riskPct": 0.5,
  "blackout": null,
  "minPaper": 10,
  "scannedAt": "2026-12-29T10:32:18.203Z",
- "briefing": "Sentiment delle ultime 6 ore (modello FinBERT) – ETH: neutro (-0.35).",
+ "briefing": "Sentiment delle ultime 6 ore (modello FinBERT) – ETH: neutro (-0.35); SOL: negativo (-0.9).",
  "signals": [
   {
    "sym": "ETHUSDT",
@@ -13,7 +13,7 @@
    "dir": "LONG",
    "action": "ATTIVO",
    "since": 1798426799999,
-   "price": 1534.75,
+   "price": 1543.55,
    "entry": 1559.19,
    "sl": 1518.8341477733074,
    "tp": 1619.723778340039,
@@ -49,7 +49,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1798441199999,
-   "price": 457.6,
+   "price": 457.8,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -78,7 +78,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1798275599999,
-   "price": 0.515,
+   "price": 0.521,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -107,7 +107,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1794700799999,
-   "price": 5.504,
+   "price": 5.525,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -136,7 +136,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 0.04605,
+   "price": 0.04635,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -165,14 +165,16 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 58.99,
+   "price": 59.61,
    "entry": null,
    "sl": null,
    "tp": null,
    "size": null,
    "news": {
-    "score": 0,
-    "heads": []
+    "score": -1,
+    "heads": [
+     "Solana lender Save to shut down after exploit, citing AI security risks"
+    ]
    },
    "bt": {
     "wrTest": 0.524,
@@ -185,7 +187,12 @@
     "n": 0,
     "avgR": null
    },
-   "key": "SOLUSDT-1d-sma-20-30-2-3"
+   "key": "SOLUSDT-1d-sma-20-30-2-3",
+   "llm": {
+    "score": -0.9,
+    "risk": "low",
+    "note": "sentiment -0.9 su 1 titoli"
+   }
   }
  ],
  "paper": {
