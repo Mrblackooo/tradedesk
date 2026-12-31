@@ -1,11 +1,40 @@
 {
- "updated": 1798685909110,
+ "updated": 1798713090422,
  "riskPct": 0.5,
  "blackout": null,
  "minPaper": 10,
- "scannedAt": "2026-12-30T10:24:11.681Z",
+ "scannedAt": "2026-12-31T10:19:18.126Z",
  "briefing": null,
  "signals": [
+  {
+   "sym": "BNBUSDT",
+   "tf": "1h",
+   "strat": "RSI 35/70 SL1.5/TP2 ATR",
+   "dir": "FLAT",
+   "action": "FLAT (SL/TP colpito)",
+   "since": 1798689599999,
+   "price": 473.1,
+   "entry": null,
+   "sl": null,
+   "tp": null,
+   "size": null,
+   "news": {
+    "score": 0,
+    "heads": []
+   },
+   "bt": {
+    "wrTest": 0.632,
+    "t": 1.34,
+    "n": 19,
+    "sharpeTest": 2.87
+   },
+   "stage": "osservazione",
+   "proof": {
+    "n": 2,
+    "avgR": -1.15
+   },
+   "key": "BNBUSDT-1h-rsi-35-70-1.5-2"
+  },
   {
    "sym": "ETHUSDT",
    "tf": "1h",
@@ -13,7 +42,7 @@
    "dir": "SHORT",
    "action": "ATTIVO",
    "since": 1798678799999,
-   "price": 1648.76,
+   "price": 1633.35,
    "entry": 1636.48,
    "sl": 1690.716668320287,
    "tp": 1555.1249975195697,
@@ -23,10 +52,10 @@
     "heads": []
    },
    "bt": {
-    "wrTest": 0.6,
-    "t": 1.28,
-    "n": 20,
-    "sharpeTest": 3.08
+    "wrTest": 0.571,
+    "t": 1.43,
+    "n": 21,
+    "sharpeTest": 3.42
    },
    "stage": "osservazione",
    "proof": {
@@ -36,33 +65,33 @@
    "key": "ETHUSDT-1h-rsi-35-70-3-4.5"
   },
   {
-   "sym": "BNBUSDT",
+   "sym": "DOTUSDT",
    "tf": "1h",
-   "strat": "RSI 35/70 SL1.5/TP2 ATR",
-   "dir": "SHORT",
-   "action": "ATTIVO",
-   "since": 1798678799999,
-   "price": 473.9,
-   "entry": 471.6,
-   "sl": 476.9380097227481,
-   "tp": 464.48265370300254,
-   "size": 44.2,
+   "strat": "Incrocio SMA 5/100 SL1/TP1.5 ATR",
+   "dir": "FLAT",
+   "action": "FLAT (SL/TP colpito)",
+   "since": 1798682399999,
+   "price": 0.548,
+   "entry": null,
+   "sl": null,
+   "tp": null,
+   "size": null,
    "news": {
     "score": 0,
     "heads": []
    },
    "bt": {
-    "wrTest": 0.667,
-    "t": 1.62,
-    "n": 18,
-    "sharpeTest": 3.38
+    "wrTest": 0.594,
+    "t": 1.73,
+    "n": 32,
+    "sharpeTest": 3.68
    },
    "stage": "osservazione",
    "proof": {
-    "n": 1,
-    "avgR": -1.16
+    "n": 0,
+    "avgR": null
    },
-   "key": "BNBUSDT-1h-rsi-35-70-1.5-2"
+   "key": "DOTUSDT-1h-sma-5-100-1-1.5"
   },
   {
    "sym": "AVAXUSDT",
@@ -71,7 +100,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1794700799999,
-   "price": 5.763,
+   "price": 5.654,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -94,42 +123,13 @@
    "key": "AVAXUSDT-1d-sma-5-50-2-3"
   },
   {
-   "sym": "DOTUSDT",
-   "tf": "1h",
-   "strat": "Incrocio SMA 5/100 SL1/TP1.5 ATR",
-   "dir": "FLAT",
-   "action": "FLAT (SL/TP colpito)",
-   "since": 1798682399999,
-   "price": 0.552,
-   "entry": null,
-   "sl": null,
-   "tp": null,
-   "size": null,
-   "news": {
-    "score": 0,
-    "heads": []
-   },
-   "bt": {
-    "wrTest": 0.613,
-    "t": 2.11,
-    "n": 31,
-    "sharpeTest": 4.38
-   },
-   "stage": "osservazione",
-   "proof": {
-    "n": 0,
-    "avgR": null
-   },
-   "key": "DOTUSDT-1h-sma-5-100-1-1.5"
-  },
-  {
    "sym": "DOGEUSDT",
    "tf": "1d",
    "strat": "Incrocio SMA 5/80 SL1/TP2 ATR",
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 0.04797,
+   "price": 0.04789,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -158,7 +158,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 61.5,
+   "price": 60.7,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -182,10 +182,10 @@
   }
  ],
  "paper": {
-  "n": 34,
-  "wr": 0.324,
-  "avgR": -0.26,
-  "sumPct": 10.08
+  "n": 35,
+  "wr": 0.314,
+  "avgR": -0.29,
+  "sumPct": 8.79
  },
  "recent": [
   {
@@ -199,9 +199,13 @@
    "tp": 464.48265370300254,
    "slPct": 1.132,
    "t0": 1798678799999,
-   "status": "open",
+   "status": "sl",
    "news": 0,
-   "blackout": false
+   "blackout": false,
+   "exit": 476.9380097227481,
+   "t1": 1798686000000,
+   "pct": -1.292,
+   "r": -1.14
   },
   {
    "id": "ETHUSDT-1h-1798678799999",
