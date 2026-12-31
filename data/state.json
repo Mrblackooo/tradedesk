@@ -1,28 +1,26 @@
 {
- "updated": 1798669583800,
+ "updated": 1798685909110,
  "riskPct": 0.5,
  "blackout": null,
  "minPaper": 10,
  "scannedAt": "2026-12-30T10:24:11.681Z",
- "briefing": "Sentiment delle ultime 6 ore (modello FinBERT) – ETH: neutro (-0.15).",
+ "briefing": null,
  "signals": [
   {
    "sym": "ETHUSDT",
    "tf": "1h",
    "strat": "RSI 35/70 SL3/TP4.5 ATR",
-   "dir": "LONG",
+   "dir": "SHORT",
    "action": "ATTIVO",
-   "since": 1798426799999,
-   "price": 1588.19,
-   "entry": 1559.19,
-   "sl": 1518.8341477733077,
-   "tp": 1619.7237783400385,
-   "size": 19.3,
+   "since": 1798678799999,
+   "price": 1648.76,
+   "entry": 1636.48,
+   "sl": 1690.716668320287,
+   "tp": 1555.1249975195697,
+   "size": 15.1,
    "news": {
     "score": 0,
-    "heads": [
-     "Ethereum researcher claims AI advance that could weaken crypto wallet security"
-    ]
+    "heads": []
    },
    "bt": {
     "wrTest": 0.6,
@@ -32,28 +30,23 @@
    },
    "stage": "osservazione",
    "proof": {
-    "n": 2,
-    "avgR": -1.04
+    "n": 3,
+    "avgR": -0.22
    },
-   "key": "ETHUSDT-1h-rsi-35-70-3-4.5",
-   "llm": {
-    "score": -0.15,
-    "risk": "low",
-    "note": "sentiment -0.15 su 1 titoli"
-   }
+   "key": "ETHUSDT-1h-rsi-35-70-3-4.5"
   },
   {
    "sym": "BNBUSDT",
    "tf": "1h",
    "strat": "RSI 35/70 SL1.5/TP2 ATR",
-   "dir": "FLAT",
-   "action": "FLAT (SL/TP colpito)",
-   "since": 1798441199999,
-   "price": 463.3,
-   "entry": null,
-   "sl": null,
-   "tp": null,
-   "size": null,
+   "dir": "SHORT",
+   "action": "ATTIVO",
+   "since": 1798678799999,
+   "price": 473.9,
+   "entry": 471.6,
+   "sl": 476.9380097227481,
+   "tp": 464.48265370300254,
+   "size": 44.2,
    "news": {
     "score": 0,
     "heads": []
@@ -78,7 +71,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1794700799999,
-   "price": 5.62,
+   "price": 5.763,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -104,14 +97,14 @@
    "sym": "DOTUSDT",
    "tf": "1h",
    "strat": "Incrocio SMA 5/100 SL1/TP1.5 ATR",
-   "dir": "SHORT",
-   "action": "ATTIVO",
-   "since": 1798660799999,
-   "price": 0.535,
-   "entry": 0.524,
-   "sl": 0.5306908753508556,
-   "tp": 0.5139636869737166,
-   "size": 39.2,
+   "dir": "FLAT",
+   "action": "FLAT (SL/TP colpito)",
+   "since": 1798682399999,
+   "price": 0.552,
+   "entry": null,
+   "sl": null,
+   "tp": null,
+   "size": null,
    "news": {
     "score": 0,
     "heads": []
@@ -136,7 +129,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 0.04676,
+   "price": 0.04797,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -165,7 +158,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 60.02,
+   "price": 61.5,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -189,12 +182,42 @@
   }
  ],
  "paper": {
-  "n": 33,
-  "wr": 0.303,
-  "avgR": -0.32,
-  "sumPct": 6.36
+  "n": 34,
+  "wr": 0.324,
+  "avgR": -0.26,
+  "sumPct": 10.08
  },
  "recent": [
+  {
+   "id": "BNBUSDT-1h-1798678799999",
+   "key": "BNBUSDT-1h-rsi-35-70-1.5-2",
+   "sym": "BNBUSDT",
+   "tf": "1h",
+   "dir": "SHORT",
+   "entry": 471.6,
+   "sl": 476.9380097227481,
+   "tp": 464.48265370300254,
+   "slPct": 1.132,
+   "t0": 1798678799999,
+   "status": "open",
+   "news": 0,
+   "blackout": false
+  },
+  {
+   "id": "ETHUSDT-1h-1798678799999",
+   "key": "ETHUSDT-1h-rsi-35-70-3-4.5",
+   "sym": "ETHUSDT",
+   "tf": "1h",
+   "dir": "SHORT",
+   "entry": 1636.48,
+   "sl": 1690.716668320287,
+   "tp": 1555.1249975195697,
+   "slPct": 3.314,
+   "t0": 1798678799999,
+   "status": "open",
+   "news": 0,
+   "blackout": false
+  },
   {
    "id": "ETHUSDT-1h-1798426799999",
    "key": "ETHUSDT-1h-rsi-35-70-3-4.5",
@@ -206,9 +229,13 @@
    "tp": 1619.723778340039,
    "slPct": 2.588,
    "t0": 1798426799999,
-   "status": "open",
+   "status": "tp",
    "news": 0,
-   "blackout": false
+   "blackout": false,
+   "exit": 1619.723778340039,
+   "t1": 1798675200000,
+   "pct": 3.722,
+   "r": 1.44
   },
   {
    "id": "BNBUSDT-1h-1798423199999",
@@ -437,44 +464,6 @@
    "t1": 1793887200000,
    "pct": -2.05,
    "r": -1.08
-  },
-  {
-   "id": "TRXUSDT-4h-1793735999999",
-   "key": "TRXUSDT-4h-brk-20-0-1-2",
-   "sym": "TRXUSDT",
-   "tf": "4h",
-   "dir": "LONG",
-   "entry": 0.3241,
-   "sl": 0.32040667056575606,
-   "tp": 0.3314866588684878,
-   "slPct": 1.14,
-   "t0": 1793735999999,
-   "status": "sl",
-   "news": 0,
-   "blackout": false,
-   "exit": 0.32040667056575606,
-   "t1": 1793779200000,
-   "pct": -1.3,
-   "r": -1.14
-  },
-  {
-   "id": "LTCUSDT-1h-1793552399999",
-   "key": "LTCUSDT-1h-sma-8-80-3-4.5",
-   "sym": "LTCUSDT",
-   "tf": "1h",
-   "dir": "SHORT",
-   "entry": 55.64,
-   "sl": 56.55837882259713,
-   "tp": 54.262431766104314,
-   "slPct": 1.651,
-   "t0": 1793552399999,
-   "status": "signal",
-   "news": 0,
-   "blackout": false,
-   "exit": 54.99,
-   "t1": 1793607750419,
-   "pct": 1.008,
-   "r": 0.61
   }
  ]
 }
