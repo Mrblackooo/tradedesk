@@ -1,10 +1,10 @@
 {
- "updated": 1798740195411,
+ "updated": 1798759502254,
  "riskPct": 0.5,
  "blackout": null,
  "minPaper": 10,
  "scannedAt": "2026-12-31T10:19:18.126Z",
- "briefing": "Sentiment delle ultime 6 ore (modello FinBERT) – ETH: neutro (-0.23).",
+ "briefing": null,
  "signals": [
   {
    "sym": "BNBUSDT",
@@ -13,7 +13,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1798689599999,
-   "price": 461.6,
+   "price": 462.8,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -42,16 +42,14 @@
    "dir": "SHORT",
    "action": "ATTIVO",
    "since": 1798678799999,
-   "price": 1582.98,
+   "price": 1596.39,
    "entry": 1636.48,
    "sl": 1690.716668320287,
    "tp": 1555.1249975195697,
    "size": 15.1,
    "news": {
     "score": 0,
-    "heads": [
-     "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk"
-    ]
+    "heads": []
    },
    "bt": {
     "wrTest": 0.571,
@@ -64,25 +62,20 @@
     "n": 3,
     "avgR": -0.22
    },
-   "key": "ETHUSDT-1h-rsi-35-70-3-4.5",
-   "llm": {
-    "score": -0.23,
-    "risk": "low",
-    "note": "sentiment -0.23 su 1 titoli"
-   }
+   "key": "ETHUSDT-1h-rsi-35-70-3-4.5"
   },
   {
    "sym": "DOTUSDT",
    "tf": "1h",
    "strat": "Incrocio SMA 5/100 SL1/TP1.5 ATR",
-   "dir": "FLAT",
-   "action": "FLAT (SL/TP colpito)",
-   "since": 1798682399999,
-   "price": 0.522,
-   "entry": null,
-   "sl": null,
-   "tp": null,
-   "size": null,
+   "dir": "SHORT",
+   "action": "ATTIVO",
+   "since": 1798743599999,
+   "price": 0.52,
+   "entry": 0.523,
+   "sl": 0.5303204007265078,
+   "tp": 0.5120193989102384,
+   "size": 35.7,
    "news": {
     "score": 0,
     "heads": []
@@ -107,7 +100,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1794700799999,
-   "price": 5.513,
+   "price": 5.51,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -136,7 +129,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 0.04615,
+   "price": 0.04612,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -165,7 +158,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 59.43,
+   "price": 59.75,
    "entry": null,
    "sl": null,
    "tp": null,
