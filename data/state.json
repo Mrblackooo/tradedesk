@@ -1,10 +1,10 @@
 {
- "updated": 1798713090422,
+ "updated": 1798740195411,
  "riskPct": 0.5,
  "blackout": null,
  "minPaper": 10,
  "scannedAt": "2026-12-31T10:19:18.126Z",
- "briefing": null,
+ "briefing": "Sentiment delle ultime 6 ore (modello FinBERT) – ETH: neutro (-0.23).",
  "signals": [
   {
    "sym": "BNBUSDT",
@@ -13,7 +13,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1798689599999,
-   "price": 473.1,
+   "price": 461.6,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -42,14 +42,16 @@
    "dir": "SHORT",
    "action": "ATTIVO",
    "since": 1798678799999,
-   "price": 1633.35,
+   "price": 1582.98,
    "entry": 1636.48,
    "sl": 1690.716668320287,
    "tp": 1555.1249975195697,
    "size": 15.1,
    "news": {
     "score": 0,
-    "heads": []
+    "heads": [
+     "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk"
+    ]
    },
    "bt": {
     "wrTest": 0.571,
@@ -62,7 +64,12 @@
     "n": 3,
     "avgR": -0.22
    },
-   "key": "ETHUSDT-1h-rsi-35-70-3-4.5"
+   "key": "ETHUSDT-1h-rsi-35-70-3-4.5",
+   "llm": {
+    "score": -0.23,
+    "risk": "low",
+    "note": "sentiment -0.23 su 1 titoli"
+   }
   },
   {
    "sym": "DOTUSDT",
@@ -71,7 +78,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1798682399999,
-   "price": 0.548,
+   "price": 0.522,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -100,7 +107,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1794700799999,
-   "price": 5.654,
+   "price": 5.513,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -129,7 +136,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 0.04789,
+   "price": 0.04615,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -158,7 +165,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 60.7,
+   "price": 59.43,
    "entry": null,
    "sl": null,
    "tp": null,
