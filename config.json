@@ -26,25 +26,6 @@
  },
  "watch": [
   {
-   "sym": "ETHUSDT",
-   "tf": "1h",
-   "st": "rsi",
-   "a": 35,
-   "b": 70,
-   "ks": 3,
-   "kt": 4.5,
-   "lo": false,
-   "active": true,
-   "adopted": "2026-12-14T18:41:51.802Z",
-   "bt": {
-    "wrTest": 0.6,
-    "t": 1.28,
-    "n": 20,
-    "sharpeTest": 3.08
-   },
-   "tested": "2026-12-30T10:24:11.679Z"
-  },
-  {
    "sym": "BNBUSDT",
    "tf": "1h",
    "st": "rsi",
@@ -56,12 +37,50 @@
    "active": true,
    "adopted": "2026-11-06T10:29:35.980Z",
    "bt": {
-    "wrTest": 0.667,
-    "t": 1.62,
-    "n": 18,
-    "sharpeTest": 3.38
+    "wrTest": 0.632,
+    "t": 1.34,
+    "n": 19,
+    "sharpeTest": 2.87
    },
-   "tested": "2026-12-30T10:24:11.681Z"
+   "tested": "2026-12-31T10:19:18.125Z"
+  },
+  {
+   "sym": "ETHUSDT",
+   "tf": "1h",
+   "st": "rsi",
+   "a": 35,
+   "b": 70,
+   "ks": 3,
+   "kt": 4.5,
+   "lo": false,
+   "active": true,
+   "adopted": "2026-12-14T18:41:51.802Z",
+   "bt": {
+    "wrTest": 0.571,
+    "t": 1.43,
+    "n": 21,
+    "sharpeTest": 3.42
+   },
+   "tested": "2026-12-31T10:19:18.126Z"
+  },
+  {
+   "sym": "DOTUSDT",
+   "tf": "1h",
+   "st": "sma",
+   "a": 5,
+   "b": 100,
+   "ks": 1,
+   "kt": 1.5,
+   "lo": false,
+   "active": true,
+   "adopted": "2026-12-28T10:57:19.218Z",
+   "bt": {
+    "wrTest": 0.594,
+    "t": 1.73,
+    "n": 32,
+    "sharpeTest": 3.68
+   },
+   "tested": "2026-12-31T10:19:18.126Z"
   },
   {
    "sym": "AVAXUSDT",
@@ -80,26 +99,7 @@
     "n": 24,
     "sharpeTest": 1.26
    },
-   "tested": "2026-12-30T10:24:11.681Z"
-  },
-  {
-   "sym": "DOTUSDT",
-   "tf": "1h",
-   "st": "sma",
-   "a": 5,
-   "b": 100,
-   "ks": 1,
-   "kt": 1.5,
-   "lo": false,
-   "active": true,
-   "adopted": "2026-12-28T10:57:19.218Z",
-   "bt": {
-    "wrTest": 0.613,
-    "t": 2.11,
-    "n": 31,
-    "sharpeTest": 4.38
-   },
-   "tested": "2026-12-30T10:24:11.681Z"
+   "tested": "2026-12-31T10:19:18.126Z"
   },
   {
    "sym": "DOGEUSDT",
@@ -118,7 +118,7 @@
     "n": 19,
     "sharpeTest": 1.69
    },
-   "tested": "2026-12-30T10:24:11.681Z"
+   "tested": "2026-12-31T10:19:18.126Z"
   },
   {
    "sym": "SOLUSDT",
@@ -137,8 +137,8 @@
     "n": 21,
     "sharpeTest": 1.35
    },
-   "tested": "2026-12-30T10:24:11.681Z"
+   "tested": "2026-12-31T10:19:18.126Z"
   }
  ],
- "scannedAt": "2026-12-30T10:24:11.681Z"
+ "scannedAt": "2026-12-31T10:19:18.126Z"
 }
