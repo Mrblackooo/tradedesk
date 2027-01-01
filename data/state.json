@@ -1,11 +1,40 @@
 {
- "updated": 1798775862999,
+ "updated": 1798806680027,
  "riskPct": 0.5,
  "blackout": null,
  "minPaper": 10,
- "scannedAt": "2026-12-31T10:19:18.126Z",
+ "scannedAt": "2027-01-01T10:46:56.721Z",
  "briefing": null,
  "signals": [
+  {
+   "sym": "ETHUSDT",
+   "tf": "1h",
+   "strat": "RSI 35/70 SL3/TP4.5 ATR",
+   "dir": "SHORT",
+   "action": "ATTIVO",
+   "since": 1798678799999,
+   "price": 1615.25,
+   "entry": 1636.48,
+   "sl": 1690.716668320287,
+   "tp": 1555.1249975195697,
+   "size": 15.1,
+   "news": {
+    "score": 0,
+    "heads": []
+   },
+   "bt": {
+    "wrTest": 0.619,
+    "t": 1.49,
+    "n": 21,
+    "sharpeTest": 3.52
+   },
+   "stage": "osservazione",
+   "proof": {
+    "n": 3,
+    "avgR": -0.22
+   },
+   "key": "ETHUSDT-1h-rsi-35-70-3-4.5"
+  },
   {
    "sym": "BNBUSDT",
    "tf": "1h",
@@ -13,7 +42,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1798689599999,
-   "price": 465.2,
+   "price": 463.2,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -36,55 +65,26 @@
    "key": "BNBUSDT-1h-rsi-35-70-1.5-2"
   },
   {
-   "sym": "ETHUSDT",
-   "tf": "1h",
-   "strat": "RSI 35/70 SL3/TP4.5 ATR",
-   "dir": "SHORT",
-   "action": "ATTIVO",
-   "since": 1798678799999,
-   "price": 1593.12,
-   "entry": 1636.48,
-   "sl": 1690.716668320287,
-   "tp": 1555.1249975195697,
-   "size": 15.1,
-   "news": {
-    "score": 0,
-    "heads": []
-   },
-   "bt": {
-    "wrTest": 0.571,
-    "t": 1.43,
-    "n": 21,
-    "sharpeTest": 3.42
-   },
-   "stage": "osservazione",
-   "proof": {
-    "n": 3,
-    "avgR": -0.22
-   },
-   "key": "ETHUSDT-1h-rsi-35-70-3-4.5"
-  },
-  {
    "sym": "DOTUSDT",
    "tf": "1h",
    "strat": "Incrocio SMA 5/100 SL1/TP1.5 ATR",
-   "dir": "SHORT",
-   "action": "ATTIVO",
-   "since": 1798743599999,
-   "price": 0.525,
-   "entry": 0.523,
-   "sl": 0.5303204007265078,
-   "tp": 0.5120193989102384,
-   "size": 35.7,
+   "dir": "FLAT",
+   "action": "FLAT (SL/TP colpito)",
+   "since": 1798801199999,
+   "price": 0.542,
+   "entry": null,
+   "sl": null,
+   "tp": null,
+   "size": null,
    "news": {
     "score": 0,
     "heads": []
    },
    "bt": {
-    "wrTest": 0.594,
-    "t": 1.73,
-    "n": 32,
-    "sharpeTest": 3.68
+    "wrTest": 0.576,
+    "t": 1.4,
+    "n": 33,
+    "sharpeTest": 2.99
    },
    "stage": "osservazione",
    "proof": {
@@ -100,7 +100,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1794700799999,
-   "price": 5.487,
+   "price": 5.624,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -129,7 +129,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 0.04615,
+   "price": 0.04647,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -158,7 +158,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1793923199999,
-   "price": 59.98,
+   "price": 60.75,
    "entry": null,
    "sl": null,
    "tp": null,
