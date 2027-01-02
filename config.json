@@ -26,25 +26,6 @@
  },
  "watch": [
   {
-   "sym": "ETHUSDT",
-   "tf": "1h",
-   "st": "rsi",
-   "a": 35,
-   "b": 70,
-   "ks": 3,
-   "kt": 4.5,
-   "lo": false,
-   "active": true,
-   "adopted": "2026-12-14T18:41:51.802Z",
-   "bt": {
-    "wrTest": 0.619,
-    "t": 1.49,
-    "n": 21,
-    "sharpeTest": 3.52
-   },
-   "tested": "2027-01-01T10:46:56.720Z"
-  },
-  {
    "sym": "BNBUSDT",
    "tf": "1h",
    "st": "rsi",
@@ -56,12 +37,12 @@
    "active": true,
    "adopted": "2026-11-06T10:29:35.980Z",
    "bt": {
-    "wrTest": 0.632,
-    "t": 1.34,
-    "n": 19,
-    "sharpeTest": 2.87
+    "wrTest": 0.6,
+    "t": 1.1,
+    "n": 20,
+    "sharpeTest": 2.41
    },
-   "tested": "2027-01-01T10:46:56.721Z"
+   "tested": "2027-01-02T09:58:35.690Z"
   },
   {
    "sym": "DOTUSDT",
@@ -75,12 +56,12 @@
    "active": true,
    "adopted": "2026-12-28T10:57:19.218Z",
    "bt": {
-    "wrTest": 0.576,
-    "t": 1.4,
-    "n": 33,
-    "sharpeTest": 2.99
+    "wrTest": 0.588,
+    "t": 1.63,
+    "n": 34,
+    "sharpeTest": 3.43
    },
-   "tested": "2027-01-01T10:46:56.721Z"
+   "tested": "2027-01-02T09:58:35.691Z"
   },
   {
    "sym": "AVAXUSDT",
@@ -99,7 +80,26 @@
     "n": 24,
     "sharpeTest": 1.26
    },
-   "tested": "2027-01-01T10:46:56.721Z"
+   "tested": "2027-01-02T09:58:35.691Z"
+  },
+  {
+   "sym": "ETHUSDT",
+   "tf": "1h",
+   "st": "rsi",
+   "a": 35,
+   "b": 70,
+   "ks": 3,
+   "kt": 4.5,
+   "lo": false,
+   "active": true,
+   "adopted": "2026-12-14T18:41:51.802Z",
+   "bt": {
+    "wrTest": 0.591,
+    "t": 1.43,
+    "n": 22,
+    "sharpeTest": 3.43
+   },
+   "tested": "2027-01-02T09:58:35.691Z"
   },
   {
    "sym": "DOGEUSDT",
@@ -118,7 +118,7 @@
     "n": 19,
     "sharpeTest": 1.69
    },
-   "tested": "2027-01-01T10:46:56.721Z"
+   "tested": "2027-01-02T09:58:35.691Z"
   },
   {
    "sym": "SOLUSDT",
@@ -137,8 +137,8 @@
     "n": 21,
     "sharpeTest": 1.35
    },
-   "tested": "2027-01-01T10:46:56.721Z"
+   "tested": "2027-01-02T09:58:35.691Z"
   }
  ],
- "scannedAt": "2027-01-01T10:46:56.721Z"
+ "scannedAt": "2027-01-02T09:58:35.691Z"
 }
